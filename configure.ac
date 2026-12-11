@@ -55,7 +55,7 @@ fi])
 
 AC_CHECK_PROG_VER(LILYPOND, lilypond, --version,
   [GNU LilyPond \([0-9]*\.[0-9.]*\.[0-9.]*\) .running Guile .*],
-  [2.2[4-6].[0-9]*],
+  [2.2[4-9].[0-9]*],
   critic_missing="$critic_missing lilypond")
 
 RGB_COLOR="0.80 0.90 1.00"
@@ -73,8 +73,7 @@ dnl Not in the AC_CONFIG_FILES([...]) list below, which bootstrap.sh regenerates
 AC_CONFIG_FILES(lyinit/include/covercolor.ly)
 
 test -n "$critic_missing" && AC_MSG_ERROR([
-*** These critical programs are missing or too old:$critic_missing
-*** Check the INSTALL file for required versions.])
+*** These critical programs are missing or have an unsupported version:$critic_missing])
 
 AC_CONFIG_FILES([\
   Makefile \
