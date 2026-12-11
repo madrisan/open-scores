@@ -162,7 +162,6 @@ ly_mainfile="${ly_pdfname%\.pdf}"
 
 if [ "$ly_parts_only" = "false" ]; then
    LY_STATIC_FILES="\
-covercolor.ly
 covercolor.ly.in
 global.ly
 logo.ly"

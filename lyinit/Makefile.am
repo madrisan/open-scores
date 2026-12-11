@@ -21,7 +21,6 @@ EXTRA_DIST = addons/translate.sh \
 	     data/jsbach \
 	     lyscaffold.sh \
 	     mutopia-export.sh \
-	     templates/covercolor.ly \
 	     templates/covercolor.ly.in \
 	     templates/global.ly \
 	     templates/header.ily \
