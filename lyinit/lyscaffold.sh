@@ -224,14 +224,6 @@ if [ "$ly_parts_only" = "false" ]; then
          echo -e "\t     logo.ly"
       fi
 
-      set -- $LY_COMMON_FILES
-      while test -n "$1"; do
-         [ "$f" = "covercolor.ly" ] && { shift; continue; }
-         echo -en "\t     $1"
-         [ "$2" ] && echo " \\" || echo ""
-         shift
-      done
-
       echo
       echo "all: \$(BUILT_SOURCES) $ly_mainfile"
 
