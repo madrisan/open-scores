@@ -15,27 +15,18 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = Ludwig-van-Beethoven-Klaviersonate-8-op.13.ly \
-	     covercolor.ly.in \
 	     global.ly \
 	     header.ily \
-	     logo.ly \
 	     parts/beethoven-klaviersonate-8-op.13-1.ly \
 	     parts/beethoven-klaviersonate-8-op.13-2.ly \
 	     parts/beethoven-klaviersonate-8-op.13-3.ly
 
-all: $(BUILT_SOURCES) Ludwig-van-Beethoven-Klaviersonate-8-op.13
+all: Ludwig-van-Beethoven-Klaviersonate-8-op.13
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

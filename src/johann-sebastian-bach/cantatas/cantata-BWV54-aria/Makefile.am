@@ -9,25 +9,15 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = JS-Bach-BWV54-Cantata-Aria.ly \
-	     covercolor.ly.in \
 	     header.ily \
-	     global.ly \
-	     logo.ly
+	     global.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV54-Cantata-Aria
+all: JS-Bach-BWV54-Cantata-Aria
 
 clean-local:
-	 -rm -f $(BUILT_SOURCES)
 	 -rm -f *.midi
 	 -rm -f *.pdf

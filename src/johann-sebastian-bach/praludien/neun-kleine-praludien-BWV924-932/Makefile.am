@@ -15,28 +15,19 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = JS-Bach-BWV924-932-Neun-kleine-Praludien.ly \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
-	     logo.ly \
              parts/neun-kleine-praludien-BWV924.ly \
              parts/neun-kleine-praludien-BWV924a.ly \
              parts/neun-kleine-praludien-BWV925.ly \
              parts/neun-kleine-praludien-BWV926.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV924-932-Neun-kleine-Praludien
+all: JS-Bach-BWV924-932-Neun-kleine-Praludien
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

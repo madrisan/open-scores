@@ -4,5 +4,5 @@
 openScoresBranding = #(not (ly:get-option 'mutopia))
 
 coverColor = #(if openScoresBranding
-                  (rgb-color @rgb_color@)   ; lavender blue
+                  (rgb-color @RGB_COLOR@)   ; lavender blue
                   white)

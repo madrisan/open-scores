@@ -2,7 +2,7 @@
 
 #(ly:set-option 'relative-includes #t)
 
-\include "../covercolor.ly"
+\include "./covercolor.ly"
 
 \header {
   tagline = ##f

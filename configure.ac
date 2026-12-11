@@ -63,6 +63,15 @@ AC_MSG_CHECKING([for front page RGB color])
 AC_MSG_RESULT([rgb-color( $RGB_COLOR )])
 AC_SUBST([RGB_COLOR], [$RGB_COLOR]) # lavender blue
 
+dnl The cover page files shared by all the scores (covercolor.ly, logo.ly)
+dnl are found by lilypond through these include paths.  covercolor.ly is
+dnl generated in the build tree, logo.ly is in the source tree.
+AC_SUBST([LILYPOND_INCLUDES],
+  ['-I $(abs_top_builddir)/lyinit/include -I $(abs_top_srcdir)/lyinit/include'])
+
+dnl Not in the AC_CONFIG_FILES([...]) list below, which bootstrap.sh regenerates.
+AC_CONFIG_FILES(lyinit/include/covercolor.ly)
+
 test -n "$critic_missing" && AC_MSG_ERROR([
 *** These critical programs are missing or too old:$critic_missing
 *** Check the INSTALL file for required versions.])

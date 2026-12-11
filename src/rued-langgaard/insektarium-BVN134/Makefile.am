@@ -15,20 +15,12 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = Rued-Langgaard-Insektarium-BVN-134.ly \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
-	     logo.ly \
 	     parts/insektarium-1.ly \
 	     parts/insektarium-2.ly \
 	     parts/insektarium-3.ly \
@@ -39,9 +31,8 @@ EXTRA_DIST = Rued-Langgaard-Insektarium-BVN-134.ly \
 	     parts/insektarium-8.ly \
 	     parts/insektarium-9.ly
 
-all: $(BUILT_SOURCES) Rued-Langgaard-Insektarium-BVN-134
+all: Rued-Langgaard-Insektarium-BVN-134
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

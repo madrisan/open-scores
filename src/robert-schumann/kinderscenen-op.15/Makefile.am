@@ -15,20 +15,12 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = Robert-Schumann-Kinderscenen-op.15.ly \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
-	     logo.ly \
 	     parts/01-von-fremden-landern-und-menschen.ly \
 	     parts/02-curiose-geschichte.ly \
 	     parts/03-hasche-mann.ly \
@@ -44,9 +36,8 @@ EXTRA_DIST = Robert-Schumann-Kinderscenen-op.15.ly \
 	     parts/13-der-dichter-spricht.ly \
 	     robert-schumann-1839.eps
 
-all: $(BUILT_SOURCES) Robert-Schumann-Kinderscenen-op.15
+all: Robert-Schumann-Kinderscenen-op.15
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

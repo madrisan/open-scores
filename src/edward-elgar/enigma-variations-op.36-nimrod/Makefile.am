@@ -9,25 +9,15 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = Edward-Elgar-Enigma-Variations-op.36-Nimrod.ly \
-	     covercolor.ly.in \
 	     header.ily \
-	     global.ly \
-	     logo.ly
+	     global.ly
 
-all: $(BUILT_SOURCES) Edward-Elgar-Enigma-Variations-op.36-Nimrod
+all: Edward-Elgar-Enigma-Variations-op.36-Nimrod
 
 clean-local:
-	 -rm -f $(BUILT_SOURCES)
 	 -rm -f *.midi
 	 -rm -f *.pdf

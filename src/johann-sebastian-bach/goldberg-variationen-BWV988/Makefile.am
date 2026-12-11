@@ -15,22 +15,14 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = JS-Bach-BWV988-Goldberg-Variationen.ly \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
 	     index.ly \
 	     last-page-jsbach-manuscript-bwv1087.png \
-	     logo.ly \
 	     macros.ly \
 	     parts/bach-goldberg-variationen-00-aria.ly \
 	     parts/bach-goldberg-variationen-01-variatio.ly \
@@ -65,9 +57,8 @@ EXTRA_DIST = JS-Bach-BWV988-Goldberg-Variationen.ly \
 	     parts/bach-goldberg-variationen-30-variatio.ly \
 	     preface.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV988-Goldberg-Variationen
+all: JS-Bach-BWV988-Goldberg-Variationen
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

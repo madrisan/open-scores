@@ -75,7 +75,7 @@ jobs:
         run: |
           # Only each piece's main assembled PDF, derived from the actual
           # build target named in that directory's Makefile.am (every one
-          # of them reads "all: $(BUILT_SOURCES) <TargetName>" and builds
+          # of them reads "all: <TargetName>" and builds
           # exactly <TargetName>.pdf -- verified against every Makefile.am
           # in the tree). This is the authoritative source, rather than
           # just collecting every *.pdf found on disk, which would also
@@ -105,7 +105,7 @@ jobs:
             while IFS= read -r -d '' makefile; do
               dir="$(dirname "$makefile")"
               [ -n "$(git ls-files -- "$dir")" ] || continue
-              target="$(sed -n 's/^all: \$(BUILT_SOURCES) //p' "$makefile" | head -1)"
+              target="$(sed -n 's/^all: //p' "$makefile" | head -1)"
               [ -n "$target" ] || continue
               pdf="$dir/$target.pdf"
               [ -f "$pdf" ] || continue
