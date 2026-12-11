@@ -17,10 +17,10 @@
 
 AM_MAKEFLAGS = --no-print-directory
 
-EXTRA_DIST = lyscaffold.sh \
-	     addons/translate.sh \
+EXTRA_DIST = addons/translate.sh \
 	     data/jsbach \
-	     templates/covercolor.ly \
+	     lyscaffold.sh \
+	     mutopia-export.sh \
 	     templates/covercolor.ly.in \
 	     templates/global.ly \
 	     templates/header.ily \

@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
+- `lyinit/mutopia-export.sh`: export a score for a submission to the Mutopia Project, with a plain cover page
 - J.S. Bach: Das wohltemperierte Klavier – Erster Teil: Praeludium und Fuga XII
 - J.S. Bach: Das wohltemperierte Klavier – Erster Teil: Praeludium und Fuga XIII
 - J.S. Bach: Das wohltemperierte Klavier – Erster Teil: Praeludium und Fuga XIV
@@ -24,6 +25,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
+- Cover pages: the Blue Lavender Open Scores branding (colored background and logo)
+  can be turned off, leaving an empty space of the same size: run `lilypond -dmutopia`,
+  or set `openScoresBranding = ##f` in `covercolor.ly`
 - Bach/Busoni: Chorale Prelude BWV 639 - better paging
 - J.S. Bach: Die Kunst der Fuge (BWV1080) - improve the en translation of the Brief notes on the completion of Contrapunctus XIV
 - J.S. Bach: Die Kunst der Fuge (BWV1080) - add a preface in english/italian and french

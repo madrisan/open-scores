@@ -162,7 +162,6 @@ ly_mainfile="${ly_pdfname%\.pdf}"
 
 if [ "$ly_parts_only" = "false" ]; then
    LY_STATIC_FILES="\
-covercolor.ly
 covercolor.ly.in
 global.ly
 logo.ly"
@@ -224,14 +223,6 @@ if [ "$ly_parts_only" = "false" ]; then
       else
          echo -e "\t     logo.ly"
       fi
-
-      set -- $LY_COMMON_FILES
-      while test -n "$1"; do
-         [ "$f" = "covercolor.ly" ] && { shift; continue; }
-         echo -en "\t     $1"
-         [ "$2" ] && echo " \\" || echo ""
-         shift
-      done
 
       echo
       echo "all: \$(BUILT_SOURCES) $ly_mainfile"
