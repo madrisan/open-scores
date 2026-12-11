@@ -1,4 +1,6 @@
-\markup {
+% Blue Lavender Open Scores logo, shown when openScoresBranding is ##t
+% (see covercolor.ly), otherwise replaced by an empty space of the same size
+openScoresLogo = \markup {
   \fill-line {
     \center-column {
       \fill-line { \abs-fontsize #20 \smallCaps "lavender" }
@@ -21,4 +23,10 @@
       }
     }
   }
+}
+
+\markup {
+  #(if openScoresBranding
+       openScoresLogo
+       (make-transparent-markup openScoresLogo))
 }
