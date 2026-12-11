@@ -130,7 +130,10 @@ builddir="$(mktemp -d)" || die "cannot create a temporary directory"
 for mainfile in "${mainfiles[@]}"; do
    name="${mainfile##*/}"
    msg "compiling $name into $builddir ..."
-   lilypond -dno-point-and-click -o "$builddir/${name%.ly}" "$mainfile" \
+   # run from the score folder, as 'make' and the Mutopia Project do: some
+   # files (e.g. the .eps images) are looked up in the current directory
+   ( cd "$outdir" \
+     && lilypond -dno-point-and-click -o "$builddir/${name%.ly}" "$name" ) \
       >"$builddir/${name%.ly}.log" 2>&1 \
       || die "the build of $name failed: see $builddir/${name%.ly}.log"
    msg "created $builddir/${name%.ly}.pdf"
