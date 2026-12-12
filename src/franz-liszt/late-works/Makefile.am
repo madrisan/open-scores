@@ -9,24 +9,15 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = Franz-Liszt-Late-Works.ly \
 	     Franz-Liszt-by-Nadar-march-1886.eps \
 	     Makefile.am \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
 	     index.ly \
-	     logo.ly \
 	     ossiasetup.ly \
 	     zweite-elegie-s.197/Franz-Liszt-Zweite-Elegie-S.197.ly \
 	     wiegenlied-s.198/Franz-Liszt-Wiegenlied-S.198.ly \
@@ -41,9 +32,8 @@ EXTRA_DIST = Franz-Liszt-Late-Works.ly \
 	     en-reve-nocturne-s.207/Franz-Liszt-En-reve-Nocturne-S.207.ly \
 	     unstern-s.208/Franz-Liszt-Unstern-S.208.ly
 
-all: $(BUILT_SOURCES) Franz-Liszt-Late-Works
+all: Franz-Liszt-Late-Works
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi ./*/*.midi
 	-rm -f *.pdf ./*/*.pdf

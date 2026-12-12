@@ -9,28 +9,18 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = JS-Bach-BWV904-Fantasie-und-Fuge.ly \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
-	     logo.ly \
 	     macros.ly \
 	     parts/fantasie-und-fuge-BWV904-1-fantasie.ly \
 	     parts/fantasie-und-fuge-BWV904-2-fuge.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV904-Fantasie-und-Fuge
+all: JS-Bach-BWV904-Fantasie-und-Fuge
 
 clean-local:
-	 -rm -f $(BUILT_SOURCES)
 	 -rm -f *.midi parts/*.midi
 	 -rm -f *.pdf parts/*.pdf

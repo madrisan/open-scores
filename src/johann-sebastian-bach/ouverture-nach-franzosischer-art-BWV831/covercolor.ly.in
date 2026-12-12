@@ -1,8 +1,0 @@
-% Blue Lavender Open Scores branding: the colored cover page and the logo.
-% Set openScoresBranding to ##f for a plain cover (e.g. for the Mutopia
-% Project), or run: lilypond -dmutopia <file>.ly
-openScoresBranding = #(not (ly:get-option 'mutopia))
-
-coverColor = #(if openScoresBranding
-                  (rgb-color @rgb_color@)   ; lavender blue
-                  white)

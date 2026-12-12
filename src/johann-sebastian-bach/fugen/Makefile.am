@@ -9,23 +9,14 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = JS-Bach-BWV946-955-Fugen.ly \
 	     Makefile.am \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
 	     index.ly \
-	     logo.ly \
 	     macros.ly \
 	     preface-en.ly \
 	     preface-fr.ly \
@@ -43,9 +34,8 @@ EXTRA_DIST = JS-Bach-BWV946-955-Fugen.ly \
 	     BWV955/parts/bach-fuga-bwv955-b-dur.ly
 #	     BWV956/parts/bach-fuga-bwv956-e-moll.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV946-955-Fugen
+all: JS-Bach-BWV946-955-Fugen
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi
 	-rm -f *.pdf

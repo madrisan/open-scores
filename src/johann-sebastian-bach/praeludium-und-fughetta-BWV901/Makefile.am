@@ -9,28 +9,18 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = JS-Bach-BWV901-Praeludium-und-Fughetta.ly \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
-	     logo.ly \
 	     parts/praeludium-und-fughetta-BWV901-1-praeludium.ly \
 	     parts/praeludium-und-fughetta-BWV901-2-fughetta.ly \
 	     parts/das-wohltemperierte-klavier-2-BWV886-2-fuga.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV901-Praeludium-und-Fughetta
+all: JS-Bach-BWV901-Praeludium-und-Fughetta
 
 clean-local:
-	 -rm -f $(BUILT_SOURCES)
 	 -rm -f *.midi parts/*.midi
 	 -rm -f *.pdf parts/*.pdf

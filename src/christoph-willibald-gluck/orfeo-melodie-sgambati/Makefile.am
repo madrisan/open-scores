@@ -15,24 +15,15 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = Christoph-Willibald-Gluck-Giovanni-Sgambati-Orfeo-Melodie.ly \
-	     covercolor.ly.in \
 	     global.ly \
-	     header.ily \
-	     logo.ly
+	     header.ily
 
-all: $(BUILT_SOURCES) Christoph-Willibald-Gluck-Giovanni-Sgambati-Orfeo-Melodie
+all: Christoph-Willibald-Gluck-Giovanni-Sgambati-Orfeo-Melodie
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi
 	-rm -f *.pdf

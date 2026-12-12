@@ -15,26 +15,18 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = JS-Bach-BWV1080-Die-Kunst-der-Fuge.ly \
 	     brief-notes-on-the-completion-of-contrapunctus-xiv-en.ly \
 	     brief-notes-on-the-completion-of-contrapunctus-xiv-fr.ly \
 	     brief-notes-on-the-completion-of-contrapunctus-xiv-it.ly \
 	     bwv1080-subjects-1-2-3-4-permutation.eps \
-	     covercolor.ly.in \
 	     global.ly \
 	     header.ily \
 	     index.ly \
 	     list-of-subjects.ly \
-	     logo.ly \
 	     macros.ly \
 	     macros-fugues-structure.ly \
 	     parts/01-contrapunctus-I.ly \
@@ -62,9 +54,8 @@ EXTRA_DIST = JS-Bach-BWV1080-Die-Kunst-der-Fuge.ly \
 	     preface-it.ly \
 	     structure-of-the-fugues.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV1080-Die-Kunst-der-Fuge
+all: JS-Bach-BWV1080-Die-Kunst-der-Fuge
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

@@ -15,22 +15,14 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = JS-Bach-BWV772-801-Inventionen-und-Sinfonien.ly \
-	     covercolor.ly.in \
 	     global.ly \
 	     header.ily \
 	     jsbach-clavier-buchlein-ornament-table.ly \
 	     jsbach-clavier-buchlein-ornament-table.eps \
-	     logo.ly \
 	     ossiasetup.ly \
 	     parts/bach-invention-01.ly \
 	     parts/bach-invention-01a.ly \
@@ -53,9 +45,8 @@ EXTRA_DIST = JS-Bach-BWV772-801-Inventionen-und-Sinfonien.ly \
 	     parts/bach-sinfonia-03.ly \
 	     parts/bach-sinfonia-04.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV772-801-Inventionen-und-Sinfonien
+all: JS-Bach-BWV772-801-Inventionen-und-Sinfonien
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

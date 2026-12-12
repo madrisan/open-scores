@@ -9,22 +9,13 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = JS-Bach-BWV846-869-Das-Wohltemperierte-Klavier-I.ly \
-	     covercolor.ly.in \
 	     global.ly \
 	     header.ily \
 	     index.ly \
-	     logo.ly \
 	     macros.ly \
 	     manuscript-cover.ly \
 	     manuscript-music.ly \
@@ -68,10 +59,9 @@ EXTRA_DIST = JS-Bach-BWV846-869-Das-Wohltemperierte-Klavier-I.ly \
 	     BWV863/das-wohltemperierte-klavier-I-18-2-fuga.ly \
 	     BWV864/das-wohltemperierte-klavier-I-19-1-praeludium.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV846-869-Das-Wohltemperierte-Klavier-I
+all: JS-Bach-BWV846-869-Das-Wohltemperierte-Klavier-I
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi BWV*/*.midi
 	-rm -f *.pdf BWV*/*.pdf
 

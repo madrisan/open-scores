@@ -161,10 +161,7 @@ done
 ly_mainfile="${ly_pdfname%\.pdf}"
 
 if [ "$ly_parts_only" = "false" ]; then
-   LY_STATIC_FILES="\
-covercolor.ly.in
-global.ly
-logo.ly"
+   LY_STATIC_FILES="global.ly"
 else
    LY_STATIC_FILES=""
 fi
@@ -208,24 +205,22 @@ if [ "$ly_parts_only" = "false" ]; then
       cat $PROGPATH/templates/makefile-head
       echo
       echo "EXTRA_DIST = ${ly_mainfile}.ly \\"
-      echo -e "\t     covercolor.ly.in \\"
       echo -e "\t     header.ily \\"
-      echo -e "\t     global.ly \\"
 
       nparts="${#ly_parts4_files[@]}"
 
       if [[ "${!ly_parts4_files[@]}" != "0" ]]; then
-         echo -e "\t     logo.ly \\"
+         echo -e "\t     global.ly \\"
          for i in ${!ly_parts4_files[@]}; do
              echo -en "\t     parts/${ly_parts4_files[$i]}"
              [ "$i" != "$(( $nparts - 1 ))" ] && echo " \\" || echo ""
          done
       else
-         echo -e "\t     logo.ly"
+         echo -e "\t     global.ly"
       fi
 
       echo
-      echo "all: \$(BUILT_SOURCES) $ly_mainfile"
+      echo "all: $ly_mainfile"
 
       echo
       if [ "$ly_parts" = "true" ]; then

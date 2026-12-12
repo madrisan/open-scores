@@ -15,21 +15,13 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = Arnold-Schoenberg-Sechs-Kleine-Klavierstucke-op.19.ly \
 	     arnold-schoenberg-photo.eps \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
-	     logo.ly \
 	     index.ly \
 	     parts/arnold-schoenberg-op-19-1.ly \
 	     parts/arnold-schoenberg-op-19-2.ly \
@@ -41,9 +33,8 @@ EXTRA_DIST = Arnold-Schoenberg-Sechs-Kleine-Klavierstucke-op.19.ly \
 	     preface-it.ly \
 	     schoenberg-busoni-letter.ly
 
-all: $(BUILT_SOURCES) Arnold-Schoenberg-Sechs-Kleine-Klavierstucke-op.19
+all: Arnold-Schoenberg-Sechs-Kleine-Klavierstucke-op.19
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi parts/*.midi
 	-rm -f *.pdf parts/*.pdf

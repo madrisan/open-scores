@@ -15,24 +15,15 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
-BUILT_SOURCES = covercolor.ly
 EXTRA_DIST = Bach-Busoni-Chorale-Prelude-BWV659.ly \
-	     covercolor.ly.in \
 	     header.ily \
-	     global.ly \
-	     logo.ly
+	     global.ly
 
-all: $(BUILT_SOURCES) Bach-Busoni-Chorale-Prelude-BWV659
+all: Bach-Busoni-Chorale-Prelude-BWV659
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi
 	-rm -f *.pdf

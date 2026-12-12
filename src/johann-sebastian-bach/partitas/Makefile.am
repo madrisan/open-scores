@@ -9,23 +9,14 @@
 ## You should have received a copy of the GNU General Public License
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-SUFFIXES = .in
-.in:; @echo "Generating $@...";\
-	sed "s,@rgb_color@,$(RGB_COLOR),g;" \
-	$< > $@
-
 %: %.ly
-	$(LILYPOND) --pdf --output $@ $<
-
-BUILT_SOURCES = covercolor.ly
+	$(LILYPOND) $(LILYPOND_INCLUDES) --pdf --output $@ $<
 
 EXTRA_DIST = JS-Bach-BWV825-830-Partiten.ly \
 	     Makefile.am \
-	     covercolor.ly.in \
 	     header.ily \
 	     global.ly \
 	     index.ly \
-	     logo.ly \
 	     preface-en.ly \
 	     preface-fr.ly \
 	     preface-it.ly \
@@ -76,9 +67,8 @@ EXTRA_DIST = JS-Bach-BWV825-830-Partiten.ly \
 	     BWV830/parts/bach-partita-6-6-gavotta.ly \
 	     BWV830/parts/bach-partita-6-7-gigue.ly
 
-all: $(BUILT_SOURCES) JS-Bach-BWV825-830-Partiten
+all: JS-Bach-BWV825-830-Partiten
 
 clean-local:
-	-rm -f $(BUILT_SOURCES)
 	-rm -f *.midi BWV*/parts/*.midi
 	-rm -f *.pdf BWV*/parts/*.pdf
