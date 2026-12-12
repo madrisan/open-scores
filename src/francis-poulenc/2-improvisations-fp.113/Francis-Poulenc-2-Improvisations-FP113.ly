@@ -1,6 +1,7 @@
 \version "2.24.1"
 
 \include "./covercolor.ly"
+\include "./license.ly"
 
 \header {
   tagline = ##f

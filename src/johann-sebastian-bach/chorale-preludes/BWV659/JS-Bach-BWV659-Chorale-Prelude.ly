@@ -3,6 +3,7 @@
 #(ly:set-option 'relative-includes #t)
 
 \include "./covercolor.ly"
+\include "./license.ly"
 \include "./macros.ly"
 
 \header {

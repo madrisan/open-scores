@@ -3,6 +3,7 @@
 #(ly:set-option 'relative-includes #t)
 
 \include "./covercolor.ly"
+\include "./license.ly"
 
 sluredTuplet =
   #(define-scheme-function (n1 n2 n3 n4 n5 n6)
