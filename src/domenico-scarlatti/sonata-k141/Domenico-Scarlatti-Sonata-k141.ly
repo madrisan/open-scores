@@ -76,7 +76,7 @@
         \null\null\null\null
         \fill-line \abs-fontsize #12 {
           \concat {
-            "Based on the score published by Alessandro Longo, Ricordi Milano, 1906-1908"
+            "Based on the Alessandro Longo edition, published by Ricordi - Milano, 1906-1908"
           }
         }
         \null\null

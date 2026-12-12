@@ -21,7 +21,7 @@
 
   opus = "BWV 208"
   title = "Schafe können sicher weiden"
-  source = "Transcription for piano by Egon Petri"
+  source = "Score shown in the YouTube video https://youtu.be/-ylUgeWBH-E"
   style = "Baroque"
 
   copyright = \markup {

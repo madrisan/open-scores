@@ -19,7 +19,7 @@
 
   opus = "S.202"
   title = "Am Grabe Richard Wagners"
-  source = ""
+  source = "Holograph manuscript, n.d. [1883]"
   style = "Romantic"
 
   copyright = \markup {

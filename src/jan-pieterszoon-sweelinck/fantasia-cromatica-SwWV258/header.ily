@@ -19,7 +19,7 @@
 
   opus = "SwWV 258"
   title = "Fantasia Cromatica"
-  source = "Jan Pieterszoon Sweelinck Opera Omnia, Amsterdam 1968"
+  source = "Jan Pieterszoon Sweelinck Opera Omnia - Amsterdam, 1968"
   style = "Baroque"
 
   copyright = \markup {

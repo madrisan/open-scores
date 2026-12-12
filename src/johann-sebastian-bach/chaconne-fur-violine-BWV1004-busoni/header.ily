@@ -21,7 +21,7 @@
 
   opus = "BWV 1004"
   title = "Chaconne für violine allein"
-  source = "Transcription for piano by Ferruccio Busoni"
+  source = "Leipzig: Breitkopf und Härtel, 1907. No. 2334 (post-1916 printing)"
   style = "Baroque"
 
   copyright = \markup {

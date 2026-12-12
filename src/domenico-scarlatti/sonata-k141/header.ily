@@ -19,7 +19,7 @@
 
   opus = "K.141"
   title = "Sonata in D minor"
-  source = ""
+  source = "Alessandro Longo edition - Milano: Ricordi, 1906-1908"
   style = "Baroque"
 
   copyright = \markup {

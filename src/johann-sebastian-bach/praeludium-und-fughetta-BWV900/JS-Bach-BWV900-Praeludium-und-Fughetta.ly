@@ -96,7 +96,7 @@
       \center-column {
         \null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: Bach-Gesellschaft Ausgabe, Leipzig (1853)"
+          \abs-fontsize #10 "Based on the Bach-Gesellschaft Ausgabe - Leipzig: Breitkopf und Härtel, 1853"
         }
         \null\null
       }

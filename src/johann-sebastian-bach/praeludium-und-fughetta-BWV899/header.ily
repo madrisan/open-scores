@@ -19,7 +19,7 @@
 
   opus = "BWV 899"
   title = "Präludium und Fughetta"
-  source = "Bach-Gesellschaft Ausgabe, Leipzig (1853)"
+  source = "Bach-Gesellschaft Ausgabe, Band 36 (pp.106-07) - Leipzig: Breitkopf und Härtel, 1890. Plate B.W. XXXVI."
   style = "Baroque"
 
   copyright = \markup {

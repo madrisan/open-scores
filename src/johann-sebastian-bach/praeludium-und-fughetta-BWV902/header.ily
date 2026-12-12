@@ -21,7 +21,7 @@
 
   opus = "BWV 902"
   title = "Praeludium und Fughetta"
-  source = "Muzgiz, n.d. Plate 23481 - Moscow"
+  source = "Moscow: Muzgiz, n.d. Plate 23481."
   style = "Baroque"
 
   copyright = \markup {

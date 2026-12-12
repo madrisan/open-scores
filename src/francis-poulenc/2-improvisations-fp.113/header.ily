@@ -19,7 +19,7 @@
 
   opus = "FP.113"
   title = "2 Improvisations"
-  source = ""
+  source = "Paris: Rouart, Lerolle & Cie., 1941. Plates R.L. 12124, R.L. 12125."
   style = ""
 
   copyright = \markup {

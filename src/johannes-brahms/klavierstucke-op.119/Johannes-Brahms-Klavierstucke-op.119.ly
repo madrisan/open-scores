@@ -87,7 +87,7 @@
     \fill-line {
       \center-column {
         \null\null\null\null
-        \fill-line { \abs-fontsize #10 "Based on the Edizioni Curci - Milano" }
+        \fill-line { \abs-fontsize #10 "Based on the score published by Edizioni Curci - Milano" }
         \null\null
       }
     }

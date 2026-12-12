@@ -19,7 +19,7 @@
 
   opus = "S.207"
   title = "En rêve (Nocturne)"
-  source = ""
+  source = "Leipzig: Breitkopf & Härtel, 1927. Plate F.L. 85."
   style = "Romantic"
 
   copyright = \markup {

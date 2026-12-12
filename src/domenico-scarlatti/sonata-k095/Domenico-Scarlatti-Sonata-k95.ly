@@ -76,7 +76,7 @@
         \null\null\null\null
         \fill-line \abs-fontsize #12 {
           \concat {
-            "Based on the score published by Ricordi, Milan"
+            "Based on the score published by Ricordi - Milano"
           }
         }
         \null\null

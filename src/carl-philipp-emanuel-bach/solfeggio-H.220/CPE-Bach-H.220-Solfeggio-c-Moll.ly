@@ -92,7 +92,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: Les Éditions Outremontaises - Montréal, 2006"
+          \abs-fontsize #10 "Based on the score published by Les Éditions Outremontaises - Montréal, 2006"
         }
         \null\null
       }

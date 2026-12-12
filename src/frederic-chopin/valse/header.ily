@@ -19,7 +19,7 @@
 
   opus = "N/A"
   title = "Valse"
-  source = "Based on the manuscript found in 2024 at the Morgan Library & Museum in New York"
+  source = "The manuscript found in 2024 at the Morgan Library & Museum in New York"
   style = "Romantic"
 
   copyright = \markup {

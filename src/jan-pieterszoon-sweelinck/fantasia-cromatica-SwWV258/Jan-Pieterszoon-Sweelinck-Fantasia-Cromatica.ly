@@ -91,7 +91,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: Jan Pieterszoon Sweelinck Opera Omnia, Amsterdam 1968"
+          \abs-fontsize #10 "Based on the Jan Pieterszoon Sweelinck Opera Omnia - Amsterdam, 1968"
         }
         \null\null
       }

@@ -19,7 +19,7 @@
 
   opus = "op. 36"
   title = "Nimrod"
-  source = "the piano solo arrangement by the composer, London: Novello & Co., 1899"
+  source = "Piano solo arrangement by the composer - London: Novello & Co., 1899"
   style = "Romantic"
 
   copyright = \markup {

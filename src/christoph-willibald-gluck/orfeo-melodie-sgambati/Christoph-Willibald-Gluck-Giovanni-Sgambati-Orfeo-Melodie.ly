@@ -82,7 +82,7 @@
         \null\null\null\null
         \fill-line \abs-fontsize #10 {
           \concat {
-            "Based on the score Mainz: B. Schott's Söhne, (ca.1878)"
+            "Based on the score published by B. Schott's Söhne - Mainz, ca. 1878"
           }
         }
         \null\null

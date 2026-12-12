@@ -19,7 +19,7 @@
 
   opus = "S.208"
   title = "Unstern! Sinistre, disastro"
-  source = ""
+  source = "Leipzig: Breitkopf & Härtel, 1927"
   style = "Romantic"
 
   copyright = \markup {

@@ -1,5 +1,5 @@
 \header {
-  composer = "Andrea Turchetto (19?-)"
+  composer = "Andrea Turchetto (1972-)"
   date = "2000"
 
   footer = "Mutopia-2025/06/28"
@@ -19,8 +19,8 @@
 
   opus = "-"
   title = "Composizioni per pianoforte"
-  source = "---"
-  style = ""
+  source = "Composer's edition (PDF), provided by the composer in 2025"
+  style = "Modern"
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

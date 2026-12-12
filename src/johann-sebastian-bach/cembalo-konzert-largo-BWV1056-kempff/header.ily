@@ -19,7 +19,7 @@
 
   opus = "BWV 1056"
   title = "Cembalo Konzert f-Moll"
-  source = "XXX"
+  source = "Score shown in the YouTube video https://youtu.be/ZqjLis56Nw8"
   style = "Baroque"
 
   copyright = \markup {

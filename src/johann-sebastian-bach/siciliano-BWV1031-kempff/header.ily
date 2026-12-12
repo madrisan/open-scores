@@ -19,7 +19,7 @@
 
   opus = "BWV 1031"
   title = "Siciliano (transcription for piano by Wilhelm Kempff)"
-  source = ""
+  source = "Score shown in the YouTube video https://youtu.be/QSFWHCeyURc"
   style = "Baroque"
 
   copyright = \markup {

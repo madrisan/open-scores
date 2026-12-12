@@ -56,24 +56,34 @@
         \null
         \line { \abs-fontsize #22 "(In You Is Joy)" }
         \null\null\null
-        \line { \abs-fontsize #24 \bold "Chorale Prelude BWV 615" }
+        \line { \abs-fontsize #28 \bold "Chorale Prelude BWV 615" }
         \null
         \line {
           \abs-fontsize #16 "from «"
           \abs-fontsize #16 \italic "Das Orgelbüchlein"
           \abs-fontsize #16 "», Part III"
         }
-        \null\null\null\null\null
-        \line { \abs-fontsize #16 \italic "arranged for Piano Solo by" }
-        \null
-        \line { \abs-fontsize #33 \bold "Ferruccio Busoni" }
         \null\null\null\null
+        \line { \abs-fontsize #14 \italic "arranged for Piano Solo by" }
+        \null
+        \line { \abs-fontsize #24 \bold "Ferruccio Busoni" }
+        \null\null\null
       }
     }
   }
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null
+        \fill-line {
+          \abs-fontsize #10 \concat { "Based on the score shown in the YouTube video " \with-url #"https://youtu.be/kn-eOBcLFLE" "https://youtu.be/kn-eOBcLFLE" }
+        }
+      }
+    }
+  }
 }
 
 Global = {

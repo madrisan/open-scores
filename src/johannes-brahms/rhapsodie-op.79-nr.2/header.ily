@@ -21,7 +21,7 @@
 
   opus = "Op. 79"
   title = "Rhapsodie nr. 2"
-  source = "Edizioni Curci Milano"
+  source = "Milano: Edizioni Curci"
   style = "Romantic"
 
   copyright = \markup {

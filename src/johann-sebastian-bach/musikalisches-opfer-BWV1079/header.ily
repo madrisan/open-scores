@@ -21,7 +21,7 @@
 
   opus = "BWV 1079"
   title = "Musikalisches Opfer"
-  source = ""
+  source = "Leipzig: Breitkopf & Härtel, 1885"
   style = "Baroque"
 
   copyright = \markup {

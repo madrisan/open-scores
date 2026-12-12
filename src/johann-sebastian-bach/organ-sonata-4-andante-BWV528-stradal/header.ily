@@ -21,7 +21,7 @@
 
   opus = "BWV 528"
   title = "Sonate 4 für Orgel in e-Moll - Andante"
-  source = "J. Schuberth & Co., n.d. Plate 7710 - Leipzig"
+  source = "Leipzig: J. Schuberth & Co., n.d. Plate 7710."
   style = "Baroque"
 
   copyright = \markup {

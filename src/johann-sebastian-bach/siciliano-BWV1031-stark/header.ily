@@ -21,7 +21,7 @@
 
   opus = "BWV 1031"
   title = "Siciliano (transcription for piano by Ludwig Stark)"
-  source = ""
+  source = "Score shown in the YouTube video https://youtu.be/exYK6Wzmh2g"
   style = "Baroque"
 
   copyright = \markup {

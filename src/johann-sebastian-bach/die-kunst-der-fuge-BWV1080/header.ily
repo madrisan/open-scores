@@ -21,7 +21,7 @@
 
   opus = "BWV 1080"
   title = "Die Kunst der Fuge"
-  source = ""
+  source = "Leipzig: Breitkopf & Härtel, 1885"
   style = "Baroque"
 
   copyright = \markup {

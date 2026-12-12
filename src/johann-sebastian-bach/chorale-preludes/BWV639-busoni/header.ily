@@ -21,7 +21,7 @@
 
   opus = "BWV 639"
   title = "Chorale Prelude - Ich ruf zu dir, Herr Jesu Christ"
-  source = "Transcription for piano by Ferruccio Busoni"
+  source = "Score shown in the YouTube video https://youtu.be/mQCh4e3kqD0"
   style = "Baroque"
 
   copyright = \markup {

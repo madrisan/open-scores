@@ -19,7 +19,7 @@
 
   opus = "BWV 543"
   title = "Präludium und Fuge"
-  source = "Youtube"
+  source = "Score shown in the YouTube video https://youtu.be/pJfNut5oUS4"
   style = "Baroque"
 
   copyright = \markup {

@@ -21,7 +21,7 @@
 
   opus = "BWV 659"
   title = "Chorale Prelude - Nun komm’ der Heiden Heiland"
-  source = "Transcription for piano by Ferruccio Busoni"
+  source = "10 Chorale Preludes, BV B 27, No.3 - Leipzig: Breitkopf und Härtel, 1898. Plate 21839."
   style = "Baroque"
 
   copyright = \markup {

@@ -75,11 +75,8 @@
     \fill-line {
       \center-column {
         \null\null\null\null
-        \fill-line \abs-fontsize #12 {
-          \concat {
-            "Based ons the score G. Schirmer, 1894 and Berners, 1908"
-          }
-        }
+        \fill-line \abs-fontsize #12 { "Based on the Klaviersonaten, Band I (pp.146-163), edited by Bertha Antonia Wallner" }
+        \fill-line \abs-fontsize #12 { "Munich: G. Henle Verlag, 1976. No. HN1032." }
         \null\null
       }
     }

@@ -19,7 +19,7 @@
 
   opus = "BWV 825-830"
   title = "Partitas"
-  source = "Muzgiz, Moscow 1968"
+  source = "Moscow: Muzgiz, 1968"
   style = "Baroque"
 
   copyright = \markup {

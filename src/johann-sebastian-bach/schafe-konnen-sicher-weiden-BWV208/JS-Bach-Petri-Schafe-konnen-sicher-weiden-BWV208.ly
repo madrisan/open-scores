@@ -84,13 +84,13 @@
         \line { \abs-fontsize #16 \bold "Was mir behagt, ist nur die muntre Jagd" }
         \null
         \line { \abs-fontsize #16 "(The lively hunt is all my heart's desire)" }
-        \null\null\null
-        \line { \abs-fontsize #24 "BWV 208" }
+        \null\null
+        \line { \abs-fontsize #24 \bold "BWV 208" }
         \null\null
         \null
         \line { \abs-fontsize #14 \italic "arranged for Piano Solo by" }
         \null
-        \line { \abs-fontsize #20 \bold "Egon Petri" }
+        \line { \abs-fontsize #24 \bold "Egon Petri" }
         \null\null\null
       }
     }
@@ -98,6 +98,16 @@
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null
+        \fill-line {
+          \abs-fontsize #10 \concat { "Based on the score shown in the YouTube video " \with-url #"https://youtu.be/-ylUgeWBH-E" "https://youtu.be/-ylUgeWBH-E" }
+        }
+      }
+    }
+  }
 }
 
 Global = {

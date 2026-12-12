@@ -71,10 +71,10 @@
           }
         }
         \null\null\null
-        \line { \abs-fontsize #28 \bold "BWV 1079" }
+        \line { \abs-fontsize #24 \bold "BWV 1079" }
         \null\null\null
         \line { \abs-fontsize #20 \italic "for piano" }
-        \null\null\null\null\null
+        \null\null\null\null
       }
     }
   }
@@ -88,6 +88,7 @@
         \fill-line {
           \abs-fontsize #10 "Based on a previous work of Arnaud Gossart"
         }
+        \fill-line { \abs-fontsize #10 "Leipzig: Breitkopf & Härtel, 1885" }
         \null\null
       }
     }

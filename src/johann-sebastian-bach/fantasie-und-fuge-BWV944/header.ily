@@ -19,7 +19,7 @@
 
   opus = "BWV 944"
   title = "Fantasie und Fuge a-Moll"
-  source = "Based on Bach-Gesellschaft Ausgabe - Leipzig: Breitkopf und Härtel, 1890"
+  source = "Bach-Gesellschaft Ausgabe - Leipzig: Breitkopf und Härtel, 1890"
   style = "Baroque"
 
   copyright = \markup {

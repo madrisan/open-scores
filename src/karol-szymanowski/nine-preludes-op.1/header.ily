@@ -21,7 +21,7 @@
 
   opus = "Op. 1"
   title = "Nine Preludes"
-  source = "-----"
+  source = "Warsaw: Gebethner and Wolff, 1906"
   style = "Modern"
 
   copyright = \markup {

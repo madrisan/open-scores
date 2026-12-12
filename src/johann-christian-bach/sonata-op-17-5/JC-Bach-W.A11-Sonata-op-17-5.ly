@@ -91,7 +91,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: Leipzig: C.F. Peters, 1927"
+          \abs-fontsize #10 "Based on the score published by C.F. Peters - Leipzig, 1927"
         }
         \null\null
       }

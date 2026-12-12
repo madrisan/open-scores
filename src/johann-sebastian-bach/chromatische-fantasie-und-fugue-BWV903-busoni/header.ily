@@ -19,7 +19,7 @@
 
   opus = "BWV 903"
   title = "Chromatische Fantasie und Fuge"
-  source = "N. Simrock - Elite Edition"
+  source = "N. Simrock (Elite Edition)"
   style = "Baroque"
 
   copyright = \markup {

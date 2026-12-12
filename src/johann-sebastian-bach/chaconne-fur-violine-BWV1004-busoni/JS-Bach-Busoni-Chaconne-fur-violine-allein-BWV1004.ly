@@ -61,20 +61,30 @@
         \line { \abs-fontsize #14 \bold "from the" }
         \null
         \line { \abs-fontsize #18 \bold "Partita in D minor for Solo Violin" }
-        \null\null\null
+        \null\null
         \line { \abs-fontsize #24 \bold "BWV 1004" }
         \null\null
         \null\null
-        \line { \abs-fontsize #13 \italic "transcribed for Piano Solo by" }
+        \line { \abs-fontsize #14 \italic "transcribed for Piano Solo by" }
         \null
-        \line { \abs-fontsize #33 \bold "Ferruccio Busoni" }
-        \null\null\null\null
+        \line { \abs-fontsize #24 \bold "Ferruccio Busoni" }
+        \null\null\null
       }
     }
   }
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null
+        \fill-line {
+          \abs-fontsize #10 "Based on the score published by Breitkopf und Härtel - Leipzig, 1907. No. 2334"
+        }
+      }
+    }
+  }
 }
 
 Global = {

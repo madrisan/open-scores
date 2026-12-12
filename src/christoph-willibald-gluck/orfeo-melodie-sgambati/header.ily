@@ -19,7 +19,7 @@
 
   opus = ""
   title = "Mélodie de Gluck (depuis Orfeo ed Euridice)"
-  source = ""
+  source = "Mainz: B. Schott's Söhne, n.d. [ca. 1878]"
   style = "Classical"
 
   copyright = \markup {
