@@ -7,13 +7,13 @@
   footer = "Mutopia-2025/12/01"
 
   lastupdated = "2025 Dec 1"
-  license = "Creative Commons Attribution Non Commercial Share Alike 4.0 International"
+  license = \openScoresLicense
   maintainerEmail = "d.madrisan@proton.me"
   maintainerWeb = "https://github.com/madrisan/open-scores"
 
   % Extra Mutopia Information
   mutopiacomposer = "SchumannR"
-  mutopiacopyright = "Creative Commons Attribution Non Commercial Share Alike 4.0 International"
+  mutopiacopyright = \openScoresLicense
   mutopiainstrument = "Piano"
   mutopiamaintainer = "Davide Madrisan"
   mutopiaopus = "Op. 15"
@@ -54,8 +54,8 @@
       \concat {
 	\concat {
 	  \abs-fontsize #8 {
-	    \with-url #"https://spdx.org/licenses/CC-BY-NC-SA-4.0.html"
-	               "Creative Commons Attribution Non Commercial Share Alike 4.0 International"
+	    \with-url #openScoresLicenseURL
+	               \openScoresLicenseName
 		       " — free to distribute, modify, and perform"
           }
 	}

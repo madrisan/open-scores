@@ -4,6 +4,7 @@
 #(ly:set-option 'relative-includes #t)
 
 \include "./covercolor.ly"
+\include "./license.ly"
 
 \header {
   tagline = ##f

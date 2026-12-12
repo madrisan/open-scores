@@ -20,6 +20,7 @@ AM_MAKEFLAGS = --no-print-directory
 EXTRA_DIST = addons/translate.sh \
 	     data/jsbach \
 	     include/covercolor.ly.in \
+	     include/license.ly.in \
 	     include/logo.ly \
 	     lyscaffold.sh \
 	     mutopia-export.sh \

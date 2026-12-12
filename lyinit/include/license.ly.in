@@ -1,0 +1,4 @@
+% The license of the scores, set in configure.ac
+openScoresLicense = "@LICENSE_SPDX@"
+openScoresLicenseName = "@LICENSE_NAME@"
+openScoresLicenseURL = "https://spdx.org/licenses/@LICENSE_SPDX@.html"
