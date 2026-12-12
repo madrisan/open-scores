@@ -84,7 +84,7 @@
       \center-column {
         \null\null
         \fill-line \abs-fontsize #10 {
-          "Based on the score published by Muzgiz, n.d. Plate 23481 - Moscow"
+          "Based on the score published by Muzgiz - Moscow, n.d. Plate 23481"
         }
         \null\null
       }

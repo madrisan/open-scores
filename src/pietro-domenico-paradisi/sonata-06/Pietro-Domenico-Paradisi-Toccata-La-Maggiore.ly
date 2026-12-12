@@ -93,7 +93,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: Alphonse Leduc, Paris"
+          \abs-fontsize #10 "Based on the score published by Alphonse Leduc - Paris"
         }
         \null\null
       }

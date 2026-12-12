@@ -77,11 +77,13 @@
         \line { \abs-fontsize #28 \bold "Vor deinen Thron tret' ich hiermit" }
         \null
         \line { \abs-fontsize #18 "(Before your throne I now appear)" }
-        \null\null\null\null
-        \line { \abs-fontsize #24 "BWV 668" }
-        \null\null\null\null\null\null
-        \fill-line { \abs-fontsize #12 "Transcribed for Piano Solo by Ruoshi Sun" }
-
+        \null\null\null
+        \line { \abs-fontsize #24 \bold "BWV 668" }
+        \null\null\null
+        \null\null
+        \line { \abs-fontsize #14 \italic "Transcribed for Piano Solo by" }
+        \null
+        \line { \abs-fontsize #24 \bold "Ruoshi Sun" }        
         \null\null\null
         \null\null\null
       }
@@ -90,6 +92,19 @@
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null\null
+        \fill-line {
+          \abs-fontsize #10 \concat { 
+            "Based on the score shown in the YouTube video "
+            \with-url #"https://youtu.be/pH4uaNrYihc" "https://youtu.be/pH4uaNrYihc"
+          }
+        }
+      }
+    }
+  }
 }
 
 Global = {

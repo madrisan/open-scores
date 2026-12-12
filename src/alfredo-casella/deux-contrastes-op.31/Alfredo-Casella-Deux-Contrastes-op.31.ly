@@ -82,7 +82,7 @@
       \center-column {
         \null\null\null
         \fill-line {
-          \abs-fontsize #12 "Based on the edition London: J. & W. Chester, Ltd., 1919. Plate J. & W. C. 2041."
+          \abs-fontsize #12 "Based on the score published by J. & W. Chester, Ltd. - London, 1919. Plate J. & W. C. 2041."
         }
         \null
       }

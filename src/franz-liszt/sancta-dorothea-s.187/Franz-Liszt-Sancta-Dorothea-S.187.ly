@@ -91,7 +91,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on the Breitkopf Härtel edition, Leipzig 1927"
+          \abs-fontsize #10 "Based on the score published by Breitkopf & Härtel - Leipzig, 1927"
         }
         \null\null
       }

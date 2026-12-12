@@ -93,7 +93,10 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on the score published by Muzgiz, Moscow 1968"
+          \abs-fontsize #10 "Based on the scores published by Breitkopf & Härtel - Leipzig, 1927, Muzgiz - Moscow,"
+        }
+        \fill-line {
+          \abs-fontsize #10 "and Editio Musica - Budapest, 1956, and on the holograph manuscript of S.202"
         }
         \null\null
       }

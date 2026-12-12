@@ -21,7 +21,7 @@
 
   opus = "BWV 772-801"
   title = "Inventionen und Sinfonien"
-  source = ""
+  source = "Bach-Gesellschaft Ausgabe, Band 3 - Leipzig: Breitkopf & Härtel, 1853; manuscripts by Johann Sebastian and Wilhelm Friedemann Bach (1720-1723)"
   style = "Baroque"
 
   copyright = \markup {

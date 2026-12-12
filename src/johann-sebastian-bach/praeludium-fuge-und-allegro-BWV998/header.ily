@@ -21,7 +21,7 @@
 
   opus = "BWV 998"
   title = "Praeludium Fuge und Allegro"
-  source = "Les Éditions Outremontaises, 2005 - Montréal"
+  source = "Montréal: Les Éditions Outremontaises, 2005"
   style = "Baroque"
 
   copyright = \markup {

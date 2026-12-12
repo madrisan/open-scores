@@ -98,7 +98,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on a score published by Marijn Hartkamp"
+          \abs-fontsize #10 "Based on the score published by Marijn Hartkamp"
         }
         \null\null
       }

@@ -19,7 +19,7 @@
 
   opus = "BWV 806-811"
   title = "Suites Anglaises"
-  source = "Based on the Johann Christian Bach's manuscript"
+  source = "Johann Christian Bach's manuscript"
   style = "Baroque"
 
   copyright = \markup {

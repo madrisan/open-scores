@@ -83,12 +83,12 @@
           \abs-fontsize #18 \bold "major for flute and harpsichord"
         }
         \null\null\null
-        \line { \abs-fontsize #24 \bold "BWV 1031" }
+        \line { \abs-fontsize #28 \bold "BWV 1031" }
         \null\null
         \null\null
-        \line { \abs-fontsize #15 \italic "transcribed for Piano Solo by" }
-        \null\null
-        \line { \abs-fontsize #33 \bold "Wilhelm Kempff" }
+        \line { \abs-fontsize #14 \italic "transcribed for Piano Solo by" }
+        \null
+        \line { \abs-fontsize #24 \bold "Wilhelm Kempff" }
         \null\null\null
       }
     }
@@ -96,6 +96,19 @@
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null\null
+        \fill-line {
+          \abs-fontsize #10 \concat { 
+            "Based on the score shown in the YouTube video "
+            \with-url #"https://youtu.be/QSFWHCeyURc" "https://youtu.be/QSFWHCeyURc"
+          }
+        }
+      }
+    }
+  }
 }
 
 Global = {

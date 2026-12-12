@@ -19,7 +19,7 @@
 
   opus = "BV 289"
   title = "Drei Albumblätter"
-  source = "Based on Breitkopf & Härtel - Leipzig, 1921"
+  source = "Leipzig: Breitkopf & Härtel, 1921"
   style = "Modern"
 
   copyright = \markup {

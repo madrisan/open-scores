@@ -80,15 +80,30 @@
         \line { \abs-fontsize #20 "BWV 1056" }
         \null\null
         \null\null
-        \line { \abs-fontsize #15 \italic "transcribed for Piano Solo by" }
-        \null\null
-        \line { \abs-fontsize #33 \bold "Wilhelm Kempff" }
+        \line { \abs-fontsize #14 \italic "transcribed for Piano Solo by" }
+        \null
+        \line { \abs-fontsize #28 \bold "Wilhelm Kempff" }
         \null\null\null
+        \null\null
       }
     }
   }
 
   \include "./logo.ly"
+
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null
+        \fill-line {
+          \abs-fontsize #10 \concat { 
+            "Based on the score shown in the YouTube video " 
+            \with-url #"https://youtu.be/ZqjLis56Nw8" "https://youtu.be/ZqjLis56Nw8"
+          }
+        }
+      }
+    }
+  }
 }
 
 Global = {

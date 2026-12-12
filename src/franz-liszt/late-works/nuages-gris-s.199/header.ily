@@ -19,7 +19,7 @@
 
   opus = "S.199"
   title = "Nuages Gris"
-  source = ""
+  source = "Leipzig: Breitkopf & Härtel, 1927. Plate F.L. 77."
   style = "Romantic"
 
   copyright = \markup {

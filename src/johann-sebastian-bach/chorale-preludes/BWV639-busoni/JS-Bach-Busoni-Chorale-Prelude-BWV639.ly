@@ -78,6 +78,16 @@
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null
+        \fill-line {
+          \abs-fontsize #10 \concat { "Based on the score shown in the YouTube video " \with-url #"https://youtu.be/mQCh4e3kqD0" "https://youtu.be/mQCh4e3kqD0" }
+        }
+      }
+    }
+  }
 }
 
 Global = {

@@ -19,7 +19,7 @@
 
   opus = "S.205"
   title = "Historische ungarische Bildnisse"
-  source = "Edito Musica Budapest, 1956"
+  source = "Budapest: Editio Musica, 1956"
   style = "Romantic"
 
   copyright = \markup {

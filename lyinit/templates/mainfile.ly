@@ -89,7 +89,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: @source@"
+          \abs-fontsize #10 "Based on the score published by @source@"
         }
         \null\null
       }

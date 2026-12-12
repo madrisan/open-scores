@@ -56,12 +56,12 @@
         \null
         \line { \abs-fontsize #18 "(Saviour of the nations, come)" }
         \null\null\null
-        \line { \abs-fontsize #24 \bold "Chorale Prelude BWV 659" }
+        \line { \abs-fontsize #26 \bold "Chorale Prelude BWV 659" }
         \null\null\null
-        \null\null\null
-        \line { \abs-fontsize #18 \italic "arranged for Piano Solo by" }
         \null\null
-        \line { \abs-fontsize #36 \bold "Ferruccio Busoni" }
+        \line { \abs-fontsize #14 \italic "arranged for Piano Solo by" }
+        \null
+        \line { \abs-fontsize #24 \bold "Ferruccio Busoni" }
         \null\null
         \null\null
       }
@@ -70,6 +70,18 @@
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null
+        \fill-line {
+          \abs-fontsize #10
+          "Based on the 10 Chorale Preludes, BV B 27 (No.3)"
+        }
+        \fill-line { \abs-fontsize #10 "Leipzig: Breitkopf und Härtel, 1898. Plate 21839." }
+      }
+    }
+  }
 }
 
 Global = {

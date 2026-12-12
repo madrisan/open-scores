@@ -1,7 +1,7 @@
 \version "2.23.82"
 
 \header {
-  composer = "Hans-Eric Apostel (1901-1972)"
+  composer = "Hans Erich Apostel (1901-1972)"
   date = "1946"
 
   footer = "Mutopia-2023/03/01"
@@ -21,7 +21,7 @@
 
   opus = "Op. 13"
   title = "Kubiniana"
-  source = "Youtube"
+  source = "Score shown in the YouTube video https://youtu.be/niWP3fCf-8U"
   style = "Dodecaphony"
 
   copyright = \markup {

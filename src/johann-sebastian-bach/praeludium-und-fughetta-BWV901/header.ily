@@ -19,7 +19,7 @@
 
   opus = "BWV 901"
   title = "Präludium und Fughetta"
-  source = "Based on: Bach-Gesellschaft Ausgabe, Leipzig (1890)"
+  source = "Bach-Gesellschaft Ausgabe - Leipzig: Breitkopf und Härtel, 1890"
   style = "Baroque"
 
   copyright = \markup {

@@ -21,7 +21,7 @@
 
   opus = "BWV 668"
   title = "Chorale Prelude - Vor deinen Thron tret' ich hiermit"
-  source = "Transcription for piano by Ruoshi Sun"
+  source = "Score shown in the YouTube video https://youtu.be/pH4uaNrYihc"
   style = "Baroque"
 
   copyright = \markup {

@@ -87,7 +87,7 @@
       \center-column {
         \null\null\null
         \fill-line {
-          \abs-fontsize #8 "Based on the partition displayed in the Youtube video https://youtu.be/8RF4LMxJ088"
+          \abs-fontsize #8 \concat { "Based on the score shown in the YouTube video " \with-url #"https://youtu.be/8RF4LMxJ088" "https://youtu.be/8RF4LMxJ088" }
         }
       }
     }

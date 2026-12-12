@@ -115,7 +115,10 @@ Subject = \relative {
     \fill-line {
       \center-column {
         \null\null\null\null
-        \fill-line { \abs-fontsize #10 "Based on a previous Mutopia work of Pierre-Luc Gauthier & Chris Sawer" }
+        \fill-line { 
+          \abs-fontsize #10 "Based on a previous Mutopia work of Pierre-Luc Gauthier & Chris Sawer"
+        }
+        \fill-line { \abs-fontsize #10 "Leipzig: Breitkopf & Härtel, 1885" }
         \null
       }
     }

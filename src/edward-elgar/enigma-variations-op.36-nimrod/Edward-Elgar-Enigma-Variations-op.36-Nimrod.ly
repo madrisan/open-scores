@@ -95,7 +95,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: the piano solo arrangement by the composer, London: Novello & Co., 1899"
+          \abs-fontsize #10 "Based on the piano solo arrangement by the composer, published by Novello & Co. - London, 1899"
         }
         \null\null
       }

@@ -93,7 +93,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on the N. Simrock edition, Berlin 1893"
+          \abs-fontsize #10 "Based on the score published by N. Simrock - Berlin, 1893"
         }
         \null\null
       }

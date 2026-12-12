@@ -19,7 +19,7 @@
 
   opus = "BWV 898"
   title = "Präludium und Fuge über den Namen BACH"
-  source = "Marijn Hartkamp publisher"
+  source = "Marijn Hartkamp"
   style = "Baroque"
 
   copyright = \markup {

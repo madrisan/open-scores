@@ -55,7 +55,7 @@
       \center-column {
         \null\null\null\null
         \null\null\null\null
-        \line { \abs-fontsize #30 \bold "Hans-Eric" }
+        \line { \abs-fontsize #30 \bold "Hans Erich" }
         \null
         \line { \abs-fontsize #80 \bold "Apostel" }
         \null\null
@@ -78,6 +78,16 @@
 
   \include "./logo.ly"
 
+  \markup {
+    \fill-line {
+      \center-column {
+        \null
+        \fill-line {
+          \abs-fontsize #10 \concat { "Based on the score shown in the YouTube video " \with-url #"https://youtu.be/niWP3fCf-8U" "https://youtu.be/niWP3fCf-8U" }
+        }
+      }
+    }
+  }
 }
 
 \include "./parts/kubiniana-02.ly"

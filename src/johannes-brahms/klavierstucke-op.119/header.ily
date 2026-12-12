@@ -21,7 +21,7 @@
 
   opus = "Op. 119"
   title = "4 Klavierstücke"
-  source = "Edizioni Curci Milano"
+  source = "Milano: Edizioni Curci"
   style = "Romantic"
 
   copyright = \markup {

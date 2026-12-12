@@ -19,7 +19,7 @@
 
   opus = "S.204"
   title = "Recueillement"
-  source = "Muzgiz: Moscow, 1927"
+  source = "Moscow: Muzgiz, n.d."
   style = "Romantic"
 
   copyright = \markup {

@@ -73,7 +73,7 @@ sluredTuplet =
         \null\null\null\null
         \fill-line \abs-fontsize #8 {
           \concat {
-            "Based on the score published by Muzgiz (Полное собрание сочинений, vol 6 - Moscow, 1958)"
+            "Based on the score published by Muzgiz - Moscow, 1958 (Полное собрание сочинений, vol. 6)"
           }
         }
         \null\null

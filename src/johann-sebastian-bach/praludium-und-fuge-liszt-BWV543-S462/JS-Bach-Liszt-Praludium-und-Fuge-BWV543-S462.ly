@@ -63,29 +63,33 @@
         \null\null\null
         \line { \abs-fontsize #36 \bold "Präludium und Fuge" }
         \null\null\null
-        \line { \abs-fontsize #20 \bold "BWV 543 / S.462a" }
+        \line { \abs-fontsize #28 \bold "BWV 543 / S.462a" }
         \null\null\null
-        \null\null\null
-        \line { \abs-fontsize #18 \italic "arranged for Piano Solo by" }
         \null\null
-        \line { \abs-fontsize #36 \bold "Franz Liszt" }
-        \null\null\null
-        \null\null\null
+        \line { \abs-fontsize #14 \italic "arranged for Piano Solo by" }
+        \null
+        \line { \abs-fontsize #28 \bold "Franz Liszt" }
+        \null\null
+        \null\null
       }
     }
   }
 
   \include "./logo.ly"
 
-%  \markup {
-%    \fill-line {
-%      \center-column {
-%        \null\null\null\null
-%        \fill-line { \abs-fontsize #10 "https://www.youtube.com/watch?v=pJfNut5oUS4" }
-%        \null\null
-%      }
-%    }
-%  }
+  \markup {
+    \fill-line {
+      \center-column {
+        \null\null\null
+        \fill-line {
+          \abs-fontsize #10 \concat { 
+            "Based on the score shown in the YouTube video "
+            \with-url #"https://youtu.be/pJfNut5oUS4" "https://youtu.be/pJfNut5oUS4"
+          }
+        }
+      }
+    }
+  }
 }
 
 \include "./parts/1-praludium.ly"

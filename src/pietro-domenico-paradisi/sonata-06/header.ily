@@ -19,7 +19,7 @@
 
   opus = "P893.06"
   title = "Allegro (Toccata) dalla Sonata no. 6 in La Maggiore"
-  source = "Alphonse Leduc, Paris"
+  source = "Paris: Alphonse Leduc"
   style = "Stile galante"
 
   copyright = \markup {

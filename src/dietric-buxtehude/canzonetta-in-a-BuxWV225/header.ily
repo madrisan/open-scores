@@ -19,7 +19,7 @@
 
   opus = "BuxWV 225"
   title = "Canzonetta in a"
-  source = "Based on: Les Éditions Outremontaises, Montréal 2007"
+  source = "Montréal: Les Éditions Outremontaises, 2007"
   style = "Baroque"
 
   copyright = \markup {

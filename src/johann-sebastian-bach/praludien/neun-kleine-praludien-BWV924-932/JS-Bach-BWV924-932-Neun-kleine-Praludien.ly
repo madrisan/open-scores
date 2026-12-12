@@ -88,7 +88,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on: Neue Bach-Ausgabe, Serie V, Band 5 / Wolfgang Plath, 1962"
+          \abs-fontsize #10 "Based on the Neue Bach-Ausgabe, Serie V, Band 5 / Wolfgang Plath, 1962"
         }
         \null\null
       }

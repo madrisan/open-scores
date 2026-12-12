@@ -19,7 +19,7 @@
 
   opus = "BWV 933-938"
   title = "Sechs kleine Präludien"
-  source = "Bach-Gesellschaft Edition Band 36 / Ernst Naumann 1890"
+  source = "Bach-Gesellschaft Ausgabe, Band 36 (Ernst Naumann) - Leipzig: Breitkopf und Härtel, 1890"
   style = "Baroque"
 
   copyright = \markup {

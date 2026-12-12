@@ -19,7 +19,7 @@
 
   opus = "Teil I, BWV 846–893"
   title = "Das Wohltemperierte Klavier"
-  source = "Based on: Carl Czerny - Leipzig: C.F. Peters"
+  source = "J.S. Bach's manuscript and the Carl Czerny edition - Leipzig, Berlin: C.F. Peters"
   style = "Baroque"
 
   copyright = \markup {

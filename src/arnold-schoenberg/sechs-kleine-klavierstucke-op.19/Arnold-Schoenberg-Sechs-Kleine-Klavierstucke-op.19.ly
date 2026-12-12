@@ -80,7 +80,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #12 "Based on the score published by Universal Edition, 1913"
+          \abs-fontsize #12 "Based on the score published by Universal Edition - Vienna, 1913"
         }
         \null\null
       }

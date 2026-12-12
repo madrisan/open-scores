@@ -19,7 +19,7 @@
 
   opus = "BVN 134"
   title = "Insektarium"
-  source = "Youtube"
+  source = "Score shown in the YouTube video https://youtu.be/8RF4LMxJ088"
   style = "Post Romantic"
 
   copyright = \markup {

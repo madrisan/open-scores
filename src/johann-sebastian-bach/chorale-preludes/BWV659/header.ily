@@ -21,7 +21,7 @@
 
   opus = "BWV 659"
   title = "Chorale Prelude - Nun komm’ der Heiden Heiland"
-  source = "Transcription for piano by Lucien Follet"
+  source = "Œuvres complètes pour orgue, Vol.2, Cah.4 (pp.46-47) - Paris: A. Durand & Fils, 1920. Plate D. & F. 9448."
   style = "Baroque"
 
   copyright = \markup {

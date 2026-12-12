@@ -19,7 +19,7 @@
 
   opus = "Wq 117/2, H.220"
   title = "Solfeggio in c-Moll"
-  source = "Les Éditions Outremontaises - Montréal, 2006"
+  source = "Montréal: Les Éditions Outremontaises, 2006"
   style = "Classical"
 
   copyright = \markup {

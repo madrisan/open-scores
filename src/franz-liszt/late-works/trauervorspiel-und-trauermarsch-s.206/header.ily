@@ -19,7 +19,7 @@
 
   opus = "S.206"
   title = "Trauervorspiel und Trauermarsch"
-  source = ""
+  source = "Moscow: Muzgiz, n.d. [ca. 1966]. Plate 2283."
   style = "Romantic"
 
   copyright = \markup {

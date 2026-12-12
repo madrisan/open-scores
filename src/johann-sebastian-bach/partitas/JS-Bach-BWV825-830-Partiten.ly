@@ -91,7 +91,7 @@
       \center-column {
         \null\null\null\null
         \fill-line {
-          \abs-fontsize #10 "Based on the score published by Muzgiz, Moscow 1968"
+          \abs-fontsize #10 "Based on the score published by Muzgiz - Moscow, 1968"
         }
         \null\null
       }

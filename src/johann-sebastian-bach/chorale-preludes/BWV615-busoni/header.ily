@@ -21,7 +21,7 @@
 
   opus = "BWV 615"
   title = "Chorale Prelude - In dir ist Freude"
-  source = "Transcription for piano by Ferruccio Busoni"
+  source = "Score shown in the YouTube video https://youtu.be/kn-eOBcLFLE"
   style = "Baroque"
 
   copyright = \markup {

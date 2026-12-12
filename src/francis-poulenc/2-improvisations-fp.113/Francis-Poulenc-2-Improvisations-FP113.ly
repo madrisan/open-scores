@@ -78,7 +78,7 @@
         \null\null\null\null
         \fill-line \abs-fontsize #10 {
           \concat {
-            "Based on the score: Paris, Rouart, Lerolle & Cie., 1941. Plates R.L. 12124, R.L. 12125"
+            "Based on the score published by Rouart, Lerolle & Cie. - Paris, 1941. Plates R.L. 12124, R.L. 12125"
           }
         }
         \null\null

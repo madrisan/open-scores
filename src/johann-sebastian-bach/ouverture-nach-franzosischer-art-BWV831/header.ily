@@ -19,7 +19,7 @@
 
   opus = "BWV 831"
   title = "Ouverture nach Französischer Art"
-  source = "Moscow: Muzyka (1990)"
+  source = "Moscow: Muzyka, 1990"
   style = "Baroque"
 
   copyright = \markup {
