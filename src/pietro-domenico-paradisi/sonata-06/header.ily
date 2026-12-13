@@ -20,7 +20,7 @@
   opus = "P893.06"
   title = "Allegro (Toccata) dalla Sonata no. 6 in La Maggiore"
   source = "Paris: Alphonse Leduc"
-  style = "Classical"
+  style = "Classical"   % Early classical
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

@@ -20,7 +20,7 @@
   opus = ""
   title = "Sogno"
   source = "Genova: Angelo Giglia"
-  style = "Modern"
+  style = "Modern"   % Neoclassic
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

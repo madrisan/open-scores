@@ -20,7 +20,7 @@
   opus = "Op. 19"
   title = "Sechs kleine Klavierstücke"
   source = "Vienna: Universal Edition, 1913. Plate U.E. 5069."
-  style = "Modern"
+  style = "Modern"   % Atonal
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")
