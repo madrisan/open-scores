@@ -10,7 +10,7 @@
   maintainerWeb = "https://github.com/madrisan/open-scores"
 
   % Extra Mutopia Information
-  mutopiacomposer = "DScarlatti"
+  mutopiacomposer = "ScarlattiD"
   mutopiacopyright = \openScoresLicense
   mutopiainstrument = "Piano"
   mutopiamaintainer = "Davide Madrisan"

@@ -10,7 +10,7 @@
   maintainerWeb = "https://github.com/madrisan/open-scores"
 
   % Extra Mutopia Information
-  mutopiacomposer = "IPizzetti"
+  mutopiacomposer = "PizzettiI"
   mutopiacopyright = \openScoresLicense
   mutopiainstrument = "Piano"
   mutopiamaintainer = "Davide Madrisan"
@@ -20,7 +20,7 @@
   opus = ""
   title = "Sogno"
   source = "Genova: Angelo Giglia"
-  style = "Neoclassic"
+  style = "Modern"   % Neoclassic
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

@@ -10,7 +10,7 @@
   maintainerWeb = "https://github.com/madrisan/open-scores"
 
   % Extra Mutopia Information
-  mutopiacomposer = "ACasella"
+  mutopiacomposer = "CasellaA"
   mutopiacopyright = \openScoresLicense
   mutopiainstrument = "Piano"
   mutopiamaintainer = "Davide Madrisan"
@@ -20,7 +20,7 @@
   opus = "Op. 31"
   title = "Deux contrastes"
   source = "London: J. & W. Chester, Ltd., 1919. Plate J. & W. C. 2041."
-  style = "Neoclassic"
+  style = "Modern"   % Neoclassic
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

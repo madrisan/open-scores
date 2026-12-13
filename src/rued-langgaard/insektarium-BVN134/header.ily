@@ -20,7 +20,7 @@
   opus = "BVN 134"
   title = "Insektarium"
   source = "Score shown in the YouTube video https://youtu.be/8RF4LMxJ088"
-  style = "Post Romantic"
+  style = "Modern"   % Post Romantic
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

@@ -10,7 +10,7 @@
   maintainerWeb = "https://github.com/madrisan/open-scores"
 
   % Extra Mutopia Information
-  mutopiacomposer = "FPoulenc"
+  mutopiacomposer = "PoulencF"
   mutopiacopyright = \openScoresLicense
   mutopiainstrument = "Piano"
   mutopiamaintainer = "Davide Madrisan"
@@ -20,7 +20,7 @@
   opus = "FP.113"
   title = "2 Improvisations"
   source = "Paris: Rouart, Lerolle & Cie., 1941. Plates R.L. 12124, R.L. 12125."
-  style = ""
+  style = "Modern"
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

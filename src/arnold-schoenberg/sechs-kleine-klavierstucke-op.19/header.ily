@@ -10,7 +10,7 @@
   maintainerWeb = "https://github.com/madrisan/open-scores"
 
   % Extra Mutopia Information
-  mutopiacomposer = "ASchoenberg"
+  mutopiacomposer = "SchoenbergA"
   mutopiacopyright = \openScoresLicense
   mutopiainstrument = "Piano"
   mutopiamaintainer = "Davide Madrisan"
@@ -20,7 +20,7 @@
   opus = "Op. 19"
   title = "Sechs kleine Klavierstücke"
   source = "Vienna: Universal Edition, 1913. Plate U.E. 5069."
-  style = "Atonal"
+  style = "Modern"   % Atonal
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

@@ -12,7 +12,8 @@
   % Extra Mutopia Information
   mutopiacomposer = "BachJS"
   mutopiacopyright = \openScoresLicense
-  mutopiainstrument = "2-Manual Harpsichord, Piano"
+  % Precise instruments: 2-Manual Harpsichord, Piano
+  mutopiainstrument = "Harpsichord, Piano"
   mutopiamaintainer = "Davide Madrisan"
   mutopiaopus = "BWV 988"
   mutopiatitle = "Goldberg Variationen"

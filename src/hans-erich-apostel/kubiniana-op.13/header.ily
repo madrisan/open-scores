@@ -22,7 +22,7 @@
   opus = "Op. 13"
   title = "Kubiniana"
   source = "Score shown in the YouTube video https://youtu.be/niWP3fCf-8U"
-  style = "Dodecaphony"
+  style = "Modern"   % Dodecaphony
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")
