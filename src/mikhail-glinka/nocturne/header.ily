@@ -14,7 +14,7 @@
   % Extra Mutopia Information
   mutopiacomposer = "GlinkaM"
   mutopiacopyright = \openScoresLicense
-  mutopiainstrument = "Piano or Harpe"
+  mutopiainstrument = "Piano, Harp"
   mutopiamaintainer = "Davide Madrisan"
   mutopiaopus = ""
   mutopiatitle = "Nocturne"

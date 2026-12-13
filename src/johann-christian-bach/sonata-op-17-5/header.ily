@@ -12,7 +12,7 @@
   % Extra Mutopia Information
   mutopiacomposer = "BachJC"
   mutopiacopyright = \openScoresLicense
-  mutopiainstrument = "Harpsichord, Fortepiano, Piano"
+  mutopiainstrument = "Harpsichord, Piano"
   mutopiamaintainer = "Davide Madrisan"
   mutopiaopus = "W. A11"
   mutopiatitle = "Six Sonatas for the Harpsichord or Piano Forte"

@@ -12,7 +12,7 @@
   % Extra Mutopia Information
   mutopiacomposer = "ParadisiPD"
   mutopiacopyright = \openScoresLicense
-  mutopiainstrument = "Clavicembalo"
+  mutopiainstrument = "Harpsichord"
   mutopiamaintainer = "Davide Madrisan"
   mutopiaopus = "P893.06"
   mutopiatitle = "Allegro (Toccata) dalla Sonata no. 6 in La Maggiore"
@@ -20,7 +20,7 @@
   opus = "P893.06"
   title = "Allegro (Toccata) dalla Sonata no. 6 in La Maggiore"
   source = "Paris: Alphonse Leduc"
-  style = "Stile galante"
+  style = "Classical"
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")

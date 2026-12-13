@@ -14,7 +14,7 @@
   % Extra Mutopia Information
   mutopiacomposer = "BachJS"
   mutopiacopyright = \openScoresLicense
-  mutopiainstrument = "Harpsichord, Fortepiano, Piano"
+  mutopiainstrument = "Harpsichord, Piano"
   mutopiamaintainer = "Davide Madrisan"
   mutopiaopus = "BWV 1079"
   mutopiatitle = "Musikalisches Opfer"
