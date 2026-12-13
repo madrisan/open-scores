@@ -20,7 +20,7 @@
   opus = "Op. 13"
   title = "Klaviersonate 8"
   source = "Klaviersonaten, Band I (pp.146-163), edited by Bertha Antonia Wallner - Munich: G. Henle Verlag, 1976. No. HN1032."
-  style = ""
+  style = "Classical"
 
   copyright = \markup {
     \override #'(font-name . "DejaVu Sans, Bold")
