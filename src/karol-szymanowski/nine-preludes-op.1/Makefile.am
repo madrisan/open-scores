@@ -21,7 +21,17 @@
 EXTRA_DIST = Karol-Szymanowski-Nine-Preludes-op.1.ly \
 	     header.ily \
 	     global.ly \
-	     parts/karol-szymanowski-op-1-1.ly
+	     index.ly \
+	     karol-szymanowski.eps \
+	     parts/karol-szymanowski-op-1-1.ly \
+	     parts/karol-szymanowski-op-1-2.ly \
+	     parts/karol-szymanowski-op-1-3.ly \
+	     parts/karol-szymanowski-op-1-4.ly \
+	     parts/karol-szymanowski-op-1-5.ly \
+	     parts/karol-szymanowski-op-1-6.ly \
+	     parts/karol-szymanowski-op-1-7.ly \
+	     parts/karol-szymanowski-op-1-8.ly \
+	     parts/karol-szymanowski-op-1-9.ly
 
 all: Karol-Szymanowski-Nine-Preludes-op.1
 

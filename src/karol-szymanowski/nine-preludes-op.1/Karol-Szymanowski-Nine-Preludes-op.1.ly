@@ -99,18 +99,30 @@
 }
 \pageBreak
 
+\include "./index.ly"
+\pageBreak
+
+\label #'PreludeI
 \include "./parts/karol-szymanowski-op-1-1.ly"
 \pageBreak
+\label #'PreludeII
 \include "./parts/karol-szymanowski-op-1-2.ly"
 \pageBreak
+\label #'PreludeIII
 \include "./parts/karol-szymanowski-op-1-3.ly"
 \pageBreak
+\label #'PreludeIV
 \include "./parts/karol-szymanowski-op-1-4.ly"
 \pageBreak
+\label #'PreludeV
 \include "./parts/karol-szymanowski-op-1-5.ly"
 \pageBreak
+\label #'PreludeVI
 \include "./parts/karol-szymanowski-op-1-6.ly"
+\label #'PreludeVII
 \include "./parts/karol-szymanowski-op-1-7.ly"
 \pageBreak
+\label #'PreludeVIII
 \include "./parts/karol-szymanowski-op-1-8.ly"
+\label #'PreludeIX
 \include "./parts/karol-szymanowski-op-1-9.ly"
