@@ -206,6 +206,14 @@ centerDynamics = {
   | s4 s\!\ppp s
 }
 
+forceBreaks = {
+  % page 1
+  \repeat unfold 4 { s2.\noBreak } s2.\break\noPageBreak  
+  \repeat unfold 4 { s2.\noBreak } s2.\break\noPageBreak  
+  \repeat unfold 4 { s2.\noBreak } s2.\break\noPageBreak  
+  \repeat unfold 4 { s2.\noBreak } s2.\break\noPageBreak  
+}
+
 \score {
   \new PianoStaff
   <<
@@ -227,6 +235,7 @@ centerDynamics = {
         \centerDynamics
       }
     >>
+    \new Devnull \forceBreaks
     \context Staff = "lower" <<
       \set Staff.midiInstrument = #"acoustic grand"
       \Global

@@ -42,6 +42,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - J.S. Bach: Musikalisches Opfer: minor reformatting and compilation warning fixes
 - J.S. Bach: Fuga B-Dur BWV955 - colorize fugue subjects
 - Karol Szymanowski: Nine Preludes op.1 - add an index page, with a portrait of the young composer
+- Karol Szymanowski: Nine Preludes op.1 - better paging, with forced line and page breaks, and engraving fixes
 
 ### Fixed
 

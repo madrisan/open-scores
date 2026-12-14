@@ -16,7 +16,7 @@ Sopran = \context Voice = "one" \relative c {
   \tempo \markup { Allegro molto - impetuoso }
   \clef bass
   \partial 8
-    \once\shape #'((0 . -2) (0 . 1.5) (0 . 1.5) (0 . 0)) PhrasingSlur
+    \once\shape #'((0 . 0.5) (0 . 1.5) (0 . 1.5) (0 . 0)) PhrasingSlur
     d8~[\(
   %1
   \tuplet 3/2 {
@@ -27,15 +27,13 @@ Sopran = \context Voice = "one" \relative c {
     \override TextScript.extra-offset = #'(0 . 1)
     a,4^\markup { "simile" } <d a'>8 g,4 <d' g>8 \clef bass f,~[
   | f <c' f>] d,4 <b' d>8 d,4 <bes' d>8\) d,~[
-    \break
   %5
-  | \once\shape #'((0 . -1) (0 . 2) (0 . 1.5) (0 . 0)) PhrasingSlur
+  | \once\shape #'((0 . -2) (0 . 2) (0 . 1.5) (0 . 0)) PhrasingSlur
     d\( <a' d>] \clef treble f4 <d' f>8 a4 <f' a>8 d~[
   | d <f d'>] d'4 <f d'>8 c4 <f c'>8 b,~[
   | b <d b'>] f,4 <b f'>8 d,4 <b' d>8 e,~[
   | e <b' e>] fis4 <b fis'>8 gis4 <b gis'>8\) a~[
-    \break
-  | \once\shape #'((0 . -1) (0 . 2) (0 . 1.5) (0 . 0)) PhrasingSlur
+  | \once\shape #'((0 . 1) (0 . -5) (0 . -2) (0 . 3)) PhrasingSlur
     a\( <c a'>] c4 <e c'>8 e4 <a e'>8 \ottava #1 a~[
   %10
   | a <c a'>] c4 <e c'>8 b4 <dis b'>8\) a~[
@@ -43,14 +41,12 @@ Sopran = \context Voice = "one" \relative c {
     \once\shape #'((0 . 0.5) (0 . -1) (0 . -2) (0 . 0)) PhrasingSlur
     <c a'>]\( \ottava #0 ees,4 <a ees'>8 d,4 <a' d>8 c,~[
   | c <ees c'>] a,4 <c a'>8 ees,4 <a ees'>8\) \ottava #1 a'~[
-    \break
   | \once\shape #'((0 . 0.5) (0 . -1) (0 . -2) (0 . 0)) PhrasingSlur
     a\( <ees' a>] \ottava #0 ees,4 <a ees'!>8 a,4 <ees' a>8 ees,~[
   | ees <a ees'>] d,4 <gis d'>8 ees4 <a ees'!>8\) f~[
   %15
   | f <aes f'>] ges4 <beses ges'>8 f4 <ces' f>8 ees,~[\(
   | ees <ces' ees>] d,4 <bes' d>8 ees,4 <ces' ees>8\) \stemUp f,~[
-    \break
   | \once\shape #'((0 . 0.5) (0 . 0) (0 . 0) (0 . -0.5)) PhrasingSlur
     f\( <ces' f>] \stemNeutral ges4 <ces ges'>8 f,4 <ces' f>8 ees,~[
   | ees <ces' ees>] d,4 <ces' d>8 ees,4 <ces' ees>8\) f,~[
@@ -58,25 +54,22 @@ Sopran = \context Voice = "one" \relative c {
     f\( <ces' f>] ges4 <a ges'>8 f4 <a f'>8 ees~[
   %20
   | ees <ces' ees>] d,4 <ces' d>8 ees,4 <ces' ees>8\) \stemUp f,~[
-    \break
   | f\( <ces' ees f>] \stemNeutral ges4 <ces ees ges>8 f,4 <ces' ees f>8 ees,~[
   | ees <ces' ees>] d,4 <ces' d>8 ees,4 <ces' ees>8\) f,~[
   | \once\shape #'((0 . -1) (0 . 1.5) (0 . 0.5) (0 . 0.5)) PhrasingSlur
     f\( <c' f>] aes4 <c aes'>8 ges4 <c ges'>8 a8~[
   | a <c a'>] gis4 <c gis'>8 a4 <c a'>8\) c~[
-    \break
   %25
   | \once\shape #'((0 . -1) (0 . 1.5) (0 . 0.5) (0 . 0.5)) PhrasingSlur
     c\( <ees c'>] b4 <ees b'>8 c4 <ees c'>8 ees~[
   | ees <ges a! ees'>] d4 <ges a d>8 ees4 <ges a ees'>8\) \ottava #1 aes~[
   | \once\shape #'(
-      ((0 . 4) (0 . -7) (0 . -6.5) (0 . 0.5))
-      ((0 . -2) (0 . -1.5) (0 . -1.5) (0 . -5))
+      ((0 . 1) (0 . -7) (0 . -6.5) (0 . 0.5))
+      ((0 . -6) (0 . -14) (0 . -10) (0 . -6))
     ) PhrasingSlur
     \once\override PhrasingSlur.outside-staff-priority = #300
     aes\( <ces ees aes>] g4 <ces ees g>8 aes4 <ces ees aes>8 ces~[
   | ces <d f ces'>] bes4 <des f bes>8 ces4 <des f ces'>8 ees~
-    \break
   | <ees aes ces ees>[ <cis cis'> <d d'>] <ges ges'>[ <e e'> <f f'>] <a a'>[ <g g'> <aes aes'>]
   }
   %30
@@ -89,35 +82,30 @@ Sopran = \context Voice = "one" \relative c {
       ((0 . 0) (0 . 0) (0 . 0) (0 . 0))
     ) PhrasingSlur
     d[\(
-    \break
   \tuplet 3/2 {
   | d <f d'>] f4 <a f'>8 a4 <d a'>8 d~[
   | d <f d'>] f4 <a f'>8 e4 <a e'>8\) ees~[
   | \once\shape #'((0 . 0) (0 . 1.5) (0 . 1.5) (0 . -1)) PhrasingSlur
     ees\( <g ees'>] bes,4 <ees bes'>8 a,4 <ees' a>8 g,~[
   | g <bes g'>] f4 <bes f'>8 ees,4 <g ees'>8\) fis8~[
-    \break
   %35
   | \once\shape #'(
-      ((0 . 3) (0 . -3) (0 . -3) (0 . 1))
+      ((0 . 3) (0 . -6) (0 . -4) (0 . 0))
     ) PhrasingSlur
     fis\( <a fis'>] a4 <c a'>8 bes4 <ees bes'>8 c~[
   | c <fis c'>] fis4 <a fis'>8 a4 <c a'>8 bes~[
   | bes <ees bes'>] g,4 <bes g'>8 f4 <bes f'>8 ees,~[
   | ees <g ees'>] bes,4 <ees bes'>8 g,4 <bes g'>8\) \ottava #1 bes'~[
-    \break
   | bes\( <cis e bes'>] g4 <bes cis g'>8 f4 <bes cis f>8 e,~[
   %40
   | e <bes' cis e>] d,4 <g bes d>8 cis,4 <g' bes cis>8 bes
   | \slurNeutral <cis e bes'>[\) g(\( <bes cis g'>]) e,[( <g bes e>) d]( <g bes d>)[ cis,( <e g cis>)]
     \ottava #0
   | bes[( <cis e bes'>) f,]( <g bes f'>)[ e( <g bes e>)] d[( <g a d>) <a, a'>]\)
-    \break
   | d[(\( <f a d>) f]( <a f'>)[ a( <d a'>]) d([ <f d'>) f]
   | <a f'>[ e( <g bes e>)] d[( <f a d>) a,]( <d f a>)[ <f, f'>( <e e'>)]\)
   %45
   | d[(\( <f d'>) a,]( <d a'>)[ d( <f d'>)] f[( <a f'>) e](
-    \break
   | <g e'>)[ d( <g d'>)] a,[( <d a'>) g,]( <d' g>)[ <f, f'>( <e e'>]\)
   }
   | <d d'>4) r
@@ -290,6 +278,26 @@ centerDynamics = {
   | s4 s\sfff s
 }
 
+forceBreaks = {
+  % page 1
+  s8\noBreak \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\pageBreak
+  % page 2
+  \repeat unfold 3 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 3 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 3 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\pageBreak
+  % page 3
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+  \repeat unfold 2 { s2.\noBreak } s2.\break\noPageBreak
+}
+
 \score {
   \new PianoStaff
   <<
@@ -311,6 +319,7 @@ centerDynamics = {
         \centerDynamics
       }
     >>
+    \new Devnull \forceBreaks
     \context Staff = "lower" <<
       \set Staff.midiInstrument = #"acoustic grand"
       \Global

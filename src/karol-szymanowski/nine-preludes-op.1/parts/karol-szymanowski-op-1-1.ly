@@ -6,7 +6,7 @@ Global = {
 
 pocopococrescendo = {
   \override TextSpanner.bound-details.left.text = \markup {
-    \hspace #1.6 \small "poco  a  poco  crescendo "
+    \small \whiteout "poco  a  poco  crescendo "
   }
 }
 ralldim = {
@@ -274,7 +274,7 @@ centerDynamics = {
   | s\!\< s
   %35
   | s s\!
-  | s \pocopococrescendo s_\startTextSpan
+  | s8 \pocopococrescendo s8_\startTextSpan s4
   | s2*3
   %40
   | \tuplet 3/2 { s8 s s } \tuplet 3/2 { s s s }_\stopTextSpan
@@ -301,6 +301,21 @@ centerDynamics = {
   | s s8 s_\stopTextSpan
 }
 
+forceBreaks = {
+  % page 1
+  \repeat unfold 4 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 5 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 5 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 4 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 4 { s2\noBreak } s2\pageBreak
+ % page 2
+  \repeat unfold 4 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 4 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 4 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 4 { s2\noBreak } s2\break\noPageBreak
+  \repeat unfold 5 { s2\noBreak } s2\break\noPageBreak
+}
+
 \score {
   \new PianoStaff
   <<
@@ -315,6 +330,7 @@ centerDynamics = {
     \context Dynamics <<
       \Global \centerDynamics
     >>
+    \new Devnull \forceBreaks
     \context Staff = "lower" <<
       \set Staff.midiInstrument = #"acoustic grand"
       \Global

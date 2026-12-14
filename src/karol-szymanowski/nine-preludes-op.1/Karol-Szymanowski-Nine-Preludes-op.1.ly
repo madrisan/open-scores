@@ -124,5 +124,6 @@
 \pageBreak
 \label #'PreludeVIII
 \include "./parts/karol-szymanowski-op-1-8.ly"
+%\pageBreak
 \label #'PreludeIX
 \include "./parts/karol-szymanowski-op-1-9.ly"

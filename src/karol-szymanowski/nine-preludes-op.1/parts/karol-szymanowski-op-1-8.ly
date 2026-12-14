@@ -68,7 +68,8 @@ Sopran = \context Voice = "one" \relative c' {
   | ees bes' aes[ ees] ges[ des ges, des)]
   %30
   | ces[( ges' ces ges'] f[ ces bes f]
-  | \stemUp f'[ bes, ees ees,)] \stemNeutral ces[(^\markup { "a tempo (poco accel.)" } aes' ces aes']
+  | \stemUp f'[ bes, ees ees,)] 
+    \stemNeutral ces[(^\markup { "a tempo (poco accel.)" } aes' ces aes']
   | ces, ges' aes, fes' aes, ees' ces, fes')
   | aes,,( fes' ces' ces' fes, bes ces, aes'
   | ces, ges' aes, aes') \stemUp\slurNeutral ces,,(\( aes' ces aes')
@@ -77,16 +78,19 @@ Sopran = \context Voice = "one" \relative c' {
   | aes,,( d aes' d) aes,( ees' aes ees')
   | aes,,( d aes' d) d,( ges d' ges)
   | \slashedGrace bes,,8 <bes ges' ees'>2.\arpeggio\)^\markup { "a tempo" }
-    \once\shape #'((0 . 0.4) (0 . 0) (0 . 0) (0 . 0)) PhrasingSlur
+    \once\shape #'(
+      ((-0.5 . 0.5) (0 . 0.5) (0 . 0.5) (0 . 0.5))
+      ((0 . -3) (0 . 1) (0 . 1) (0 . -2))
+    ) PhrasingSlur
     ees8^(\( ges
   | aes bes4 g8~) g[( des' ces'! g)]
   %40
   | <c, aes'>[( <ces ees>) <bes ges'>( <a c>^~)] c d
     \hideNotes \grace c \unHideNotes <d ges>\arpeggio d
-  | \slashedGrace bes,8 <bes ges' ees'>2.\)\arpeggio^\markup { "a tempo" }
+  | \slashedGrace bes,8 <bes ges' ees'>2.\)\arpeggio^\markup { \hspace #2 "a tempo" }
     \once\shape #'(
-      ((0 . -3) (0 . 1) (0 . 1) (0 . -1))
-      ((0 . 3) (0 . 2) (0 . 1) (0 . 0))
+      ((-0.5 . 0.5) (0 . 0.5) (0 . 0.5) (0 . 0.5))
+      ((0 . -3) (0 . 1) (0 . 1) (0 . -2))
     ) PhrasingSlur
     ees8^(\( ges
   | aes bes4 g8~) g[( des' ces'! g)]
@@ -298,7 +302,10 @@ Bass = \context Voice = "four" \relative c' {
   | <fes ces'>( <bes,, bes'>) <fes''( ces' fes>( <bes,, bes'>)
   | <f'' ces' f>( <bes,, bes'>) <ges'' ces ges'>( <bes,, bes'>)
   | <f'' ces' f>( <bes,, bes'>) <aes'' bes ges' bes>( <bes,, bes'>)
-  | ees,8[( ees'_\markup { "pesante" } ges' bes,^\markup { "affett." } bes' ees,^~)] ees4
+  | \once \override Slur.outside-staff-priority = #400
+    \once\shape #'((0 . 4) (0 . 3) (0 . 2) (0 . 2)) Slur
+    ees,8[( ees'_\markup { \hspace #-1.5 "pesante" }
+    ges' bes,^\markup { "affett." } bes' ees,^~)] ees4
   | ees,,8[( ees' bes' ees~)] ees2
   %40
   | ees,8 ees' bes' c~ <c ges'>4 <bes aes'!>\arpeggio
@@ -365,7 +372,7 @@ centerDynamics = {
   | s4 s-\markup { "cresc" } s s-\markup { "rall." }
   | s4 s s s-\markup { "rall." }
   | s4\ff s s s\f
-  | \once\override Hairpin.rotation = #'(10 -1 0) s4\< s2.
+  | \once\override Hairpin.rotation = #'(6 -1 0) s4\< s2.
   %40
   | s4\!\> s s\! s
   | s-\markup { \hspace #-2 "più" \dynamic p } s2.
@@ -377,6 +384,25 @@ centerDynamics = {
   | s4\< s s\! s
   | s1
   | s16 s8.\pp s2.
+}
+
+forceBreaks = {
+  % page 1
+  s4\noBreak \repeat unfold 3 { s1\noBreak } s1\break\noPageBreak
+  \repeat unfold 4 { s1\noBreak } s1\break\noPageBreak
+  \repeat unfold 3 { s1\noBreak } s1\break\noPageBreak
+  \repeat unfold 3 { s1\noBreak } s1\break\noPageBreak
+  s1\noBreak s2.\noBreak s1\pageBreak
+  % page 2
+  s2.\noBreak s1\noBreak s1\noPageBreak
+  s1\noBreak s1*5/4\noBreak s1\noPageBreak s1\break\noPageBreak
+  \repeat unfold 3 { s1\noBreak } s1\break\noPageBreak
+  \repeat unfold 3 { s1\noBreak } s1\break\noPageBreak
+  \repeat unfold 2 { s1\noBreak } s1\break\noPageBreak
+  \repeat unfold 2 { s1\noBreak } s1\pageBreak
+  % page 3
+  \repeat unfold 2 { s1\noBreak } s1\break\noPageBreak
+  \repeat unfold 3 { s1\noBreak } s1\break\noPageBreak
 }
 
 \score {
@@ -400,6 +426,7 @@ centerDynamics = {
         \centerDynamics
       }
     >>
+    \new Devnull \forceBreaks
     \context Staff = "lower" <<
       \set Staff.midiInstrument = #"acoustic grand"
       \Global
