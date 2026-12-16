@@ -41,6 +41,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - J.S. Bach: Fugen BWV946-954: number the fugues I-IX in their titles and in the index
 - J.S. Bach: Musikalisches Opfer: minor reformatting and compilation warning fixes
 - J.S. Bach: Fuga B-Dur BWV955 - colorize fugue subjects
+- Karol Szymanowski: Nine Preludes op.1 - add an index page, with a portrait of the young composer
+- Karol Szymanowski: Nine Preludes op.1 - better paging, with forced line and page breaks, and engraving fixes
 
 ### Fixed
 
@@ -58,6 +60,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Domenico Scarlatti: Sonata K.30 - fix 'unrecognized image file' warning in Domenico Scarlatti Sonata k30
 - J.S. Bach: Schafe konnen sicher weiden BWV208: fix wrong metadata in header.ily
 - J.S. Bach: Die Kunst der Fuge (BWV1080) - make all index links dynamic via \with-link, fixing broken navigation
+- Karol Szymanowski: Nine Preludes op.1 - add the missing parts to EXTRA_DIST, so that the distributed score builds
 
 ## [v70] - 2026-01-16
 

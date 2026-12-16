@@ -55,7 +55,9 @@ Sopran = \context Voice = "one" \relative c' {
   | \time 1/2 <d g d'>~^\markup { \hspace #-2.5 "ten." }
   | \time 3/2 \tempo "Poco meno mosso" <d d'>1 <g bes>2
   | \stemUp <d d'>1^^ \once\override NoteColumn.force-hshift = #0.4 cis'2
-  | \once\override NoteColumn.force-hshift = #0.6 a bes <d f>
+  | \once\override NoteColumn.force-hshift = #0.6
+    \override Stem.length-fraction = #0.7
+    a bes <d f>
   %30
   | f4 e f e f e
   | \ottava #1 a2 a s2
@@ -95,8 +97,10 @@ Alto = \context Voice = "two" \relative c' {
   | des2 <bes c g'>~( <aes c f>4 <ces ees>)
   | c ces ces!2 c4 ces
   | ces2 <aes bes f'>(^\markup { "dolcissimo" } <ges ees'>8 <f des'> <ees c'> <des bes'>)
+    \bar "||"
   %20
   | ges2 c,8 ges' aes ees'
+    \bar "||"
   | s2 <aes, aes'>4_\( q \tuplet 3/2 { <aes bes des aes'>( <d, beses' d> <ees ees'>)\) }
   | s8 <f f'>4 q8 \tuplet 3/2 { <f g! bes f'>4( <bes, ges' bes> <c c'>) } s8 <des des'>( <c c'> <des des'>)
   | s8 <dis dis'>( <cis cis'> <dis dis'>) s8 <e e'> <dis dis'> <e e'> d\rest fis_^ eis_^ fis_^
@@ -108,11 +112,14 @@ Alto = \context Voice = "two" \relative c' {
     \unHideNotes
   | \once\override NoteColumn.force-hshift = #1.8 g8 bes4 a8~ a g bes d <f, f'>4 <ees ees'>
   | a8\rest bes4 a8~ a g bes d <a a'>4 <g g'>
-  | <f f'>4. <e! e'!>8~ q <d d'> <f f'> <a a'> <c c'>4 <bes bes'>
+  | <f f'>4.
+    <e!~ e'!\tweak extra-offset #'(0 . 0.4) ~>8
+    q <d d'> <f f'> <a a'> <c c'>4 <bes bes'>
   %30
   | <c c'>8(_\( <bes bes'>4 <a a'>8) <c c'>8( <bes bes'>4 <a a'>8) <c c'>8( <bes bes'>4 <a a'>8)\)
   | \ottava #1 <f' f'>4. <e e'>8~ q <d d'> <f f'> <a a'> <f' a f'>2~
-  | q1.^\fermata
+  | \once \override Script.outside-staff-priority = #500
+    q1.^\fermata
 }
 
 Tenor = \context Voice = "three" \relative c' {
@@ -151,7 +158,6 @@ Bass = \context Voice = "four" \relative c' {
   | d'' f, bes, bes, d'' f, bes, bes, d'' e, bes bes,
   | \stemNeutral cis'' e, a, a,~ a e' a cis e a \staffUpper cis e
     \bar "||"
-    %\break
   | \staffLower r8 a d, a~ a f d g,~ g des' f bes
   %15
   | r8 f' bes, f~ f bes, f bes, <bes'' e> bes' bes, bes,
@@ -222,6 +228,21 @@ centerDynamics = {
   | s16\! s8.\pp\> s4 s\! s-\markup { "rall." \dynamic ppp } s s
 }
 
+forceBreaks = {
+  % page 1
+  \repeat unfold 2 { s1.\noBreak } s1.\break\noPageBreak
+  \repeat unfold 2 { s1.\noBreak } s1.\break\noPageBreak
+  \repeat unfold 2 { s1.\noBreak } s1.\break\noPageBreak
+  \repeat unfold 2 { s1.\noBreak } s1.\break\noPageBreak
+  \repeat unfold 2 { s1.\noBreak } s1.\pageBreak
+  % page 2
+  \repeat unfold 2 { s1.\noBreak } s1.\break\noPageBreak
+  s1.\noBreak s1\noBreak s1.\break\noPageBreak
+  \repeat unfold 2 { s1.\noBreak } s1.\break\noPageBreak
+  s1.\noBreak s2\noBreak s1.\noBreak s1.\break\noPageBreak
+  \repeat unfold 3 { s1.\noBreak } s1.\pageBreak
+}
+
 \score {
   \new PianoStaff
   <<
@@ -243,6 +264,7 @@ centerDynamics = {
         \centerDynamics
       }
     >>
+    \new Devnull \forceBreaks
     \context Staff = "lower" <<
       \set Staff.midiInstrument = #"acoustic grand"
       \Global
