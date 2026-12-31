@@ -57,7 +57,9 @@ EXTRA_DIST = JS-Bach-BWV846-869-Das-Wohltemperierte-Klavier-I.ly \
 	     BWV862/das-wohltemperierte-klavier-I-17-2-fuga.ly \
 	     BWV863/das-wohltemperierte-klavier-I-18-1-praeludium.ly \
 	     BWV863/das-wohltemperierte-klavier-I-18-2-fuga.ly \
-	     BWV864/das-wohltemperierte-klavier-I-19-1-praeludium.ly
+	     BWV864/das-wohltemperierte-klavier-I-19-1-praeludium.ly \
+	     BWV864/das-wohltemperierte-klavier-I-19-2-fuga.ly \
+	     BWV865/das-wohltemperierte-klavier-I-20-1-praeludium.ly
 
 all: JS-Bach-BWV846-869-Das-Wohltemperierte-Klavier-I
 
