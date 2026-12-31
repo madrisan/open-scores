@@ -207,4 +207,7 @@
 \include "./BWV864/das-wohltemperierte-klavier-I-19-2-fuga.ly"
 \pageBreak
 
+\include "./BWV865/das-wohltemperierte-klavier-I-20-1-praeludium.ly"
+\pageBreak
+
 \include "./manuscript-music.ly"
