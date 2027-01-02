@@ -72,7 +72,7 @@ Alto = \context Voice = "two" \relative c'' {
   | s1*9/8*4
   %16
   | <<
-      { 
+      {
         r16 d' c b c g~
         \once\shape #'((0 . 0) (0 . 0) (-1 . 0) (-1 . 0)) Tie
         g4.~ \hideNoteHead g
@@ -80,7 +80,7 @@ Alto = \context Voice = "two" \relative c'' {
       \new Voice {
         \voiceOne s4
         \once\shape #'((0 . 0) (0 . 0) (-1 . 0) (-1 . 0)) Tie
-        c8~ 
+        c8~
         \once\shape #'((0 . -0.5) (0 . 0) (0 . 0) (-1 . -1)) Tie
         c4.~ \once \stemDown <g c>4.
       }
@@ -88,10 +88,10 @@ Alto = \context Voice = "two" \relative c'' {
   | a16\rest a bes c bes a  g\rest a bes c bes a  r a bes c bes a
   | <<
       { e16\rest a g fis g d~  d4.~  d4. }
-      \new Voice { 
-        \voiceOne s4 g8~  
+      \new Voice {
+        \voiceOne s4 g8~
         \once\shape #'((0 . 0) (0 . 0) (-1 . 0) (-1 . 0)) Tie
-        g4.~ \hideNoteHead g4. 
+        g4.~ \hideNoteHead g4.
       }
     >>
   | d16\rest e f! g f e  d16\rest e f g f e  e16\rest e f g f e
@@ -137,7 +137,7 @@ Tenor = \context Voice = "three" \relative c {
   | d,8 e f  b, c d  gis, a b
   %25
   | c,4.~  c8 c' d  e d e
-  | \voiceThree 
+  | \voiceThree
     \once\shape #'((0 . 0.5) (0 . 1) (0 . 1) (0 . 0.5)) Tie
     a,4.~  a16 b cis d e f  g8 f e
   | d4.~  d16 a' b cis d e  f8 e d
@@ -195,6 +195,6 @@ Bass = \context Voice = "four" \relative c {
     }
   }
   \midi {
-    \tempo 4 = 100
+    \tempo 4. = 88
   }
 }
