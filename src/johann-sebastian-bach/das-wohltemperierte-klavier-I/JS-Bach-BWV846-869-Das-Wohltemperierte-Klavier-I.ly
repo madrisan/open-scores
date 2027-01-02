@@ -209,5 +209,27 @@
 
 \include "./BWV865/das-wohltemperierte-klavier-I-20-1-praeludium.ly"
 \pageBreak
+\include "./BWV865/das-wohltemperierte-klavier-I-20-2-fuga.ly"
+\pageBreak
+
+%\include "./BWV866/das-wohltemperierte-klavier-I-21-1-praeludium.ly"
+%\pageBreak
+%\include "./BWV866/das-wohltemperierte-klavier-I-21-2-fuga.ly"
+%\pageBreak
+
+%\include "./BWV867/das-wohltemperierte-klavier-I-22-1-praeludium.ly"
+%\pageBreak
+%\include "./BWV867/das-wohltemperierte-klavier-I-22-2-fuga.ly"
+%\pageBreak
+
+%\include "./BWV868/das-wohltemperierte-klavier-I-23-1-praeludium.ly"
+%\pageBreak
+%\include "./BWV868/das-wohltemperierte-klavier-I-23-2-fuga.ly"
+%\pageBreak
+
+%\include "./BWV869/das-wohltemperierte-klavier-I-24-1-praeludium.ly"
+%\pageBreak
+%\include "./BWV869/das-wohltemperierte-klavier-I-24-2-fuga.ly"
+%\pageBreak
 
 \include "./manuscript-music.ly"

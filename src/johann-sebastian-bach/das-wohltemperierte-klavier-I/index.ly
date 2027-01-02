@@ -69,15 +69,14 @@
 \noPageBreak
 \markup \indexItem "Praeludium und Fuga XX"  #'Praeludium20 "a-moll (A minor)" "865"
 \noPageBreak
-
 %\markup \indexItem "Praeludium und Fuga XXI"  #'Praeludium21 "B-dur (B-flat major)" "866"
-\noPageBreak
+%\noPageBreak
 %\markup \indexItem "Praeludium und Fuga XXII"  #'Praeludium22 "b-moll (B-flat minor)" "867"
-\noPageBreak
+%\noPageBreak
 %\markup \indexItem "Praeludium und Fuga XXIII"  #'Praeludium23 "H-dur (B major)" "868"
-\noPageBreak
+%\noPageBreak
 %\markup \indexItem "Praeludium und Fuga XXIV"  #'Praeludium24 "h-moll (B minor)" "869"
-\noPageBreak
+%\noPageBreak
 
 \markup \column \abs-fontsize #10 {
   \null

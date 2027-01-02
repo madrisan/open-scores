@@ -39,13 +39,6 @@ Soprano = \context Voice = "one" \relative c' {
     \fine
 }
 
-Alto = \context Voice = "two" \relative c' {
-  \voiceTwo
-  \stemNeutral\tieNeutral
-  \override Rest.staff-position = #0
-  %1
-}
-
 Tenor = \context Voice = "three" \relative c {
   \voiceThree
   \override MultiMeasureRest.staff-position = #0
@@ -143,19 +136,6 @@ Bass = \context Voice = "four" \relative c {
     \fine
 }
 
-centerDynamics = {
- %| s4\pp s2.
-}
-
-forceBreaks = {
-  % page 1
- %\repeat unfold 2 { s1\noBreak } s1\break\noPageBreak
- %[...]
- %\repeat unfold 2 { s1\noBreak } s1\pageBreak
- % page 2
-  %[...]
-}
-
 \score {
   \new PianoStaff
   <<
@@ -165,10 +145,7 @@ forceBreaks = {
       \Global
       \clef treble
       \Soprano
-      \Alto
     >>
-    \new Devnull \forceBreaks
-    \context Dynamics = "dynamics" \centerDynamics
     \context Staff = "lower" <<
       \set Staff.midiInstrument = #"acoustic grand"
       \Global
